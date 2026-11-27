@@ -97,6 +97,7 @@ public class Rainbow extends SettingsPreferenceFragment {
 
         switch (preference.getKey()) {
             case "statusbar_category":
+            case "oneui_design_category":
             case "lockscreen":
             case "misc_category":
             case "spoofing":

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The XPerience Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:settings="http://schemas.android.com/apk/res/com.android.settings"
+    android:title="@string/oneui_design_title">
+
+    <mx.xperience.framework.preference.SystemSettingMainSwitchPreference
+        android:key="xpe_oneui_design_master"
+        android:title="@string/oneui_design_master_title"
+        android:defaultValue="true" />
+
+    <PreferenceCategory
+        android:key="oneui_design_components_category"
+        android:title="@string/oneui_design_components_category">
+
+        <mx.xperience.framework.preference.SystemSettingSwitchPreference
+            android:key="xpe_oneui_design_recoil"
+            android:title="@string/oneui_design_recoil_title"
+            android:summary="@string/oneui_design_recoil_summary"
+            android:dependency="xpe_oneui_design_master"
+            android:defaultValue="true" />
+
+        <mx.xperience.framework.preference.SystemSettingSwitchPreference
+            android:key="xpe_oneui_design_popups"
+            android:title="@string/oneui_design_popups_title"
+            android:summary="@string/oneui_design_popups_summary"
+            android:dependency="xpe_oneui_design_master"
+            android:defaultValue="true" />
+
+        <mx.xperience.framework.preference.SystemSettingSwitchPreference
+            android:key="xpe_oneui_design_seekbar"
+            android:title="@string/oneui_design_seekbar_title"
+            android:summary="@string/oneui_design_seekbar_summary"
+            android:dependency="xpe_oneui_design_master"
+            android:defaultValue="true" />
+
+        <mx.xperience.framework.preference.SystemSettingSwitchPreference
+            android:key="xpe_oneui_design_switches"
+            android:title="@string/oneui_design_switches_title"
+            android:summary="@string/oneui_design_switches_summary"
+            android:dependency="xpe_oneui_design_master"
+            android:defaultValue="true" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

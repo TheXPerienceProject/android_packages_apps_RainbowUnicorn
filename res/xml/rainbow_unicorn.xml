@@ -31,6 +31,15 @@ limitations under the License.
         settings:layout="@layout/rainbow_dashboard_preference"
         android:icon="@drawable/ic_status_settings" />
 
+    <!-- One UI 9 Design & Physics -->
+    <Preference
+        android:key="oneui_design_category"
+        android:title="@string/oneui_design_title"
+        android:summary="@string/oneui_design_dashboard_summary"
+        android:fragment="mx.xperience.unicorn.fragments.OneUiDesignSettings"
+        settings:layout="@layout/rainbow_dashboard_preference"
+        android:icon="@drawable/ic_oneui_design" />
+
     <!-- Lockscreen -->
     <Preference
         android:key="lockscreen"

@@ -1214,4 +1214,18 @@
     <string name="charging_animation_show_on_lockscreen_summary">Play animation when plugged in on lockscreen</string>
     <string name="charging_animation_show_on_aod_title">Show on ambient display (AOD)</string>
     <string name="charging_animation_show_on_aod_summary">Play animation when plugged in while screen is in ambient/always-on display</string>
+
+    <!-- One UI 9 Design & Physics -->
+    <string name="oneui_design_title">One UI 9 Design &amp; Physics</string>
+    <string name="oneui_design_dashboard_summary">Elastic popups, dialogs, seekbars, switches, and recoil feedback</string>
+    <string name="oneui_design_master_title">Enable One UI 9 design</string>
+    <string name="oneui_design_components_category">Components &amp; Animations</string>
+    <string name="oneui_design_recoil_title">Recoil &amp; touch physics</string>
+    <string name="oneui_design_recoil_summary">Soft press-and-release elastic compression on cards, lists, and buttons</string>
+    <string name="oneui_design_popups_title">Popups, dialogs &amp; overlays</string>
+    <string name="oneui_design_popups_summary">Elastic animations and rounded corners for menus, dialogs, bottom sheets, toasts, and tooltips</string>
+    <string name="oneui_design_seekbar_title">SeekBars &amp; volume sliders</string>
+    <string name="oneui_design_seekbar_summary">Expandable One UI tracks, morphing thumbs, progress bars, and pill volume sliders</string>
+    <string name="oneui_design_switches_title">One UI 9 switches</string>
+    <string name="oneui_design_switches_summary">Pill-shaped switches with smooth cubic-bezier thumb animation</string>
 </resources>

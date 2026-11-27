@@ -13,4 +13,18 @@
     <string name="qs_media_wave_progress_summary">Mostrar onda fluida inspirada en One UI 9 en los reproductores de la pantalla de bloqueo y panel de notificaciones</string>
     <string name="beta_feature_title">Función Beta</string>
     <string name="beta_feature_desc">Esta función está en desarrollo. Puede contener errores visuales o de rendimiento.</string>
+
+    <!-- Diseño y Físicas One UI 9 -->
+    <string name="oneui_design_title">Diseño y físicas One UI 9</string>
+    <string name="oneui_design_dashboard_summary">Popups elásticos, diálogos, seekbars, switches y efecto recoil</string>
+    <string name="oneui_design_master_title">Activar diseño One UI 9</string>
+    <string name="oneui_design_components_category">Componentes y animaciones</string>
+    <string name="oneui_design_recoil_title">Efecto Recoil y física táctil</string>
+    <string name="oneui_design_recoil_summary">Compresión elástica suave al presionar tarjetas, listas y botones</string>
+    <string name="oneui_design_popups_title">Popups, diálogos y notificaciones</string>
+    <string name="oneui_design_popups_summary">Animaciones elásticas y esquinas redondeadas en menús, diálogos, bottom sheets, toasts y tooltips</string>
+    <string name="oneui_design_seekbar_title">SeekBars y sliders de volumen</string>
+    <string name="oneui_design_seekbar_summary">Pistas expansibles, thumbs fluidos, barras de progreso y volumen estilo píldora</string>
+    <string name="oneui_design_switches_title">Interruptores (Switches) One UI 9</string>
+    <string name="oneui_design_switches_summary">Interruptores estilo píldora con animación suave cúbica</string>
 </resources>

@@ -40,4 +40,5 @@
     <string name="liquid_glass_widgets_summary">Mostrar barra de batería y estado/enfoque translúcidos debajo del reloj grande</string>
     <string name="liquid_glass_shortcuts_title">Botones inferiores Liquid Glass</string>
     <string name="liquid_glass_shortcuts_summary">Estilizar los atajos inferiores con anillos de cristal translúcido</string>
+    <string name="liquid_glass_clock_required_summary">Disponible mientras el reloj Liquid Glass esté activo</string>
 </resources>

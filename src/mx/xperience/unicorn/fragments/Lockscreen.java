@@ -8,6 +8,10 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
+import android.database.ContentObserver;
+import android.net.Uri;
+import android.os.Handler;
+import android.os.Looper;
 import android.os.UserHandle;
 import android.content.res.Resources;
 import android.hardware.fingerprint.FingerprintManager;
@@ -44,6 +48,8 @@ import android.provider.SearchIndexableResource;
 
 import com.android.internal.util.xperience.XperienceUtils;
 
+import org.json.JSONObject;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -56,8 +62,12 @@ public class Lockscreen extends SettingsPreferenceFragment implements
     private static final String KEY_UDFPS_ANIMATION = "udfps_animation";
     private static final String KEY_UDFPS_ICON = "udfps_icons";
     private static final String UDFPS_RESOURCES_PACKAGE = "mx.xperience.udfps.animations";
+    private static final String KEY_LIQUID_GLASS_CATEGORY = "liquid_glass_clock_category";
+    private static final String LIQUID_GLASS_CLOCK_ID = "LiquidGlassClock";
 
     private PreferenceCategory mLockScreenCategory;
+    private PreferenceCategory mLiquidGlassCategory;
+    private ContentObserver mClockObserver;
 
     private PreferenceCategory mAnimationsCategory;
     private Preference mUdfpsAnimation;
@@ -74,6 +84,7 @@ public class Lockscreen extends SettingsPreferenceFragment implements
 
 
         mLockScreenCategory = (PreferenceCategory) findPreference(LOCKSCREEN_INTERFACE_CATEGORY);
+        mLiquidGlassCategory = (PreferenceCategory) findPreference(KEY_LIQUID_GLASS_CATEGORY);
 
         mAnimationsCategory = (PreferenceCategory) findPreference(KEY_ANIMATIONS_CATEGORY);
         mUdfpsAnimation = (Preference) findPreference(KEY_UDFPS_ANIMATION);
@@ -101,6 +112,84 @@ public class Lockscreen extends SettingsPreferenceFragment implements
                 preferenceScreen.removePreference(mAnimationsCategory);
             }
         }
+
+        updateLiquidGlassState();
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+        updateLiquidGlassState();
+        Context ctx = getContext();
+        if (ctx != null && mClockObserver == null) {
+            mClockObserver = new ContentObserver(new Handler(Looper.getMainLooper())) {
+                @Override
+                public void onChange(boolean selfChange, Uri uri) {
+                    updateLiquidGlassState();
+                }
+            };
+            ctx.getContentResolver().registerContentObserver(
+                    Settings.Secure.getUriFor(Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_FACE),
+                    false,
+                    mClockObserver,
+                    UserHandle.USER_CURRENT);
+        }
+    }
+
+    @Override
+    public void onPause() {
+        Context ctx = getContext();
+        if (ctx != null && mClockObserver != null) {
+            ctx.getContentResolver().unregisterContentObserver(mClockObserver);
+            mClockObserver = null;
+        }
+        super.onPause();
+    }
+
+    private void updateLiquidGlassState() {
+        if (mLiquidGlassCategory == null) return;
+        Context ctx = getContext();
+        if (ctx == null) return;
+        boolean enabled = isLiquidGlassClockActive(ctx);
+        for (int i = 0; i < mLiquidGlassCategory.getPreferenceCount(); i++) {
+            mLiquidGlassCategory.getPreference(i).setEnabled(enabled);
+        }
+        mLiquidGlassCategory.setSummary(
+                enabled ? null : getString(R.string.liquid_glass_clock_required_summary));
+    }
+
+    private static boolean isLiquidGlassClockActive(Context ctx) {
+        String raw = Settings.Secure.getStringForUser(
+                ctx.getContentResolver(),
+                Settings.Secure.LOCK_SCREEN_CUSTOM_CLOCK_FACE,
+                UserHandle.USER_CURRENT);
+        if (TextUtils.isEmpty(raw)) {
+            return LIQUID_GLASS_CLOCK_ID.equals(resolveFallbackClockId(ctx));
+        }
+        try {
+            String clockId = new JSONObject(raw).optString("clockId", "");
+            if (TextUtils.isEmpty(clockId)) {
+                return LIQUID_GLASS_CLOCK_ID.equals(resolveFallbackClockId(ctx));
+            }
+            return LIQUID_GLASS_CLOCK_ID.equals(clockId);
+        } catch (Exception e) {
+            return false;
+        }
+    }
+
+    private static String resolveFallbackClockId(Context ctx) {
+        try {
+            Context sysUiCtx = ctx.createPackageContext(
+                    "com.android.systemui", Context.CONTEXT_IGNORE_SECURITY);
+            Resources res = sysUiCtx.getResources();
+            int id = res.getIdentifier(
+                    "lockscreen_clock_id_fallback", "string", "com.android.systemui");
+            if (id != 0) {
+                return res.getString(id);
+            }
+        } catch (Exception ignored) {
+        }
+        return LIQUID_GLASS_CLOCK_ID;
     }
 
     @Override

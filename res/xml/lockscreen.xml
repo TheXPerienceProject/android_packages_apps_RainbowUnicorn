@@ -101,4 +101,39 @@ limitations under the License.
             android:fragment="mx.xperience.unicorn.fragments.lockscreen.ChargingAnimationSettings" />
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="liquid_glass_clock_category"
+        android:title="@string/liquid_glass_clock_category_title">
+
+        <mx.xperience.framework.preference.SystemSettingSeekBarPreference
+            android:key="xpe_liquid_glass_height"
+            android:title="@string/liquid_glass_clock_height_title"
+            android:summary="@string/liquid_glass_clock_height_summary"
+            android:defaultValue="175"
+            android:max="225"
+            settings:min="115"
+            settings:interval="5"
+            settings:units="%" />
+
+        <mx.xperience.framework.preference.SystemSettingSeekBarPreference
+            android:key="xpe_liquid_glass_opacity"
+            android:title="@string/liquid_glass_clock_opacity_title"
+            android:summary="@string/liquid_glass_clock_opacity_summary"
+            android:defaultValue="48"
+            android:max="85"
+            settings:min="15"
+            settings:interval="5"
+            settings:units="%" />
+
+        <mx.xperience.framework.preference.SystemSettingSeekBarPreference
+            android:key="xpe_liquid_glass_rim"
+            android:title="@string/liquid_glass_clock_rim_title"
+            android:summary="@string/liquid_glass_clock_rim_summary"
+            android:defaultValue="85"
+            android:max="100"
+            settings:min="20"
+            settings:interval="5"
+            settings:units="%" />
+    </PreferenceCategory>
+
 </PreferenceScreen>

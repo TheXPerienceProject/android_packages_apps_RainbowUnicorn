@@ -1228,4 +1228,13 @@
     <string name="oneui_design_seekbar_summary">Expandable One UI tracks, morphing thumbs, progress bars, and pill volume sliders</string>
     <string name="oneui_design_switches_title">One UI 9 switches</string>
     <string name="oneui_design_switches_summary">Pill-shaped switches with smooth cubic-bezier thumb animation</string>
+
+    <!-- Liquid Glass Lockscreen Clock -->
+    <string name="liquid_glass_clock_category_title">Liquid Glass clock</string>
+    <string name="liquid_glass_clock_height_title">Digit stretch height</string>
+    <string name="liquid_glass_clock_height_summary">Adjust vertical height of the Liquid Glass lockscreen clock</string>
+    <string name="liquid_glass_clock_opacity_title">Glass fill opacity</string>
+    <string name="liquid_glass_clock_opacity_summary">Translucency of the tinted glass fill</string>
+    <string name="liquid_glass_clock_rim_title">Specular rim intensity</string>
+    <string name="liquid_glass_clock_rim_summary">Edge highlight thickness for the glass outline</string>
 </resources>

@@ -27,4 +27,13 @@
     <string name="oneui_design_seekbar_summary">Pistas expansibles, thumbs fluidos, barras de progreso y volumen estilo píldora</string>
     <string name="oneui_design_switches_title">Interruptores (Switches) One UI 9</string>
     <string name="oneui_design_switches_summary">Interruptores estilo píldora con animación suave cúbica</string>
+
+    <!-- Reloj Liquid Glass en pantalla de bloqueo -->
+    <string name="liquid_glass_clock_category_title">Reloj Liquid Glass</string>
+    <string name="liquid_glass_clock_height_title">Altura de dígitos</string>
+    <string name="liquid_glass_clock_height_summary">Ajusta el estiramiento vertical del reloj Liquid Glass</string>
+    <string name="liquid_glass_clock_opacity_title">Opacidad del vidrio</string>
+    <string name="liquid_glass_clock_opacity_summary">Translucidez del relleno tintado del reloj</string>
+    <string name="liquid_glass_clock_rim_title">Intensidad del borde especular</string>
+    <string name="liquid_glass_clock_rim_summary">Grosor del brillo en los contornos del cristal</string>
 </resources>

@@ -149,4 +149,5 @@
     <!-- IME button space -->
     <!-- Charging Animation -->
     <string name="charging_animation_color_mode_default">Standar</string>
+    <!-- One UI 9 Design & Physics -->
 </resources>

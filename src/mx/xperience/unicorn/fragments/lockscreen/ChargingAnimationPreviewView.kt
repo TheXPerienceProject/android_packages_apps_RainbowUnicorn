@@ -48,6 +48,9 @@ class ChargingAnimationPreviewView @JvmOverloads constructor(
         const val COLOR_MODE_ACCENT = 1
         const val COLOR_MODE_RAINBOW = 2
 
+        // Virtual viewport width matching the mockup card proportions independently of screen DPI.
+        private const val VIRTUAL_WIDTH = 124f
+
         @JvmStatic
         fun getOverlayWattage(context: Context?): Int {
             if (context == null) return 0
@@ -266,9 +269,9 @@ class ChargingAnimationPreviewView @JvmOverloads constructor(
                     speed = 0.6f + Random.nextFloat() * 1.0f,
                     size = 1.5f + Random.nextFloat() * 2f,
                     alpha = 0.4f + Random.nextFloat() * 0.6f,
-                    x = Random.nextFloat() * 200f,
-                    y = Random.nextFloat() * 300f,
-                    vy = -0.8f - Random.nextFloat() * 1.2f,
+                    x = Random.nextFloat(),
+                    y = Random.nextFloat(),
+                    vy = -0.004f - Random.nextFloat() * 0.006f,
                     char = matrixCharSet.random()
                 )
             )
@@ -371,8 +374,8 @@ class ChargingAnimationPreviewView @JvmOverloads constructor(
                         p.radius = 35f + Random.nextFloat() * 40f
                     }
                     p.y += p.vy
-                    if (p.y < 20f) {
-                        p.y = height.toFloat()
+                    if (p.y < 0.05f) {
+                        p.y = 1f
                         p.char = matrixCharSet.random()
                     }
                 }
@@ -418,19 +421,26 @@ class ChargingAnimationPreviewView @JvmOverloads constructor(
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
 
-        val w = width.toFloat()
-        val h = height.toFloat()
-        val cx = w / 2f
+        if (width <= 0 || height <= 0) return
+
+        val scale = width.toFloat() / VIRTUAL_WIDTH
+        val vw = VIRTUAL_WIDTH
+        val vh = height.toFloat() / scale
+        val cx = vw / 2f
         // Lowered position to sit in the lower-middle half, below clock and widgets
-        val cy = h * 0.55f
+        val cy = vh * 0.56f
+
+        canvas.save()
+        canvas.scale(scale, scale)
 
         // Draw ambient lockscreen mockup clock
-        timePaint.textSize = 28f
-        canvas.drawText("10:08", cx, h * 0.22f, timePaint)
+        timePaint.textSize = 20f
+        canvas.drawText("10:08", cx, vh * 0.22f, timePaint)
 
         if (!isEnabled) {
-            timePaint.textSize = 12f
+            timePaint.textSize = 11f
             canvas.drawText("Animation Disabled", cx, cy, timePaint)
+            canvas.restore()
             return
         }
 
@@ -440,17 +450,19 @@ class ChargingAnimationPreviewView @JvmOverloads constructor(
             STYLE_AOSP_RIPPLE -> drawAospRipple(canvas, cx, cy, color)
             STYLE_XPERIENCE -> drawXPerience(canvas, cx, cy, color)
             STYLE_WARP_PULSE -> drawWarpPulse(canvas, cx, cy, color)
-            STYLE_XIAOMI_HYPEROS -> drawXiaomiHyperOS(canvas, cx, cy, h, color)
+            STYLE_XIAOMI_HYPEROS -> drawXiaomiHyperOS(canvas, cx, cy, vh, color)
             STYLE_OPPO_SUPERVOOC -> drawOppoSuperVOOC(canvas, cx, cy, color)
-            STYLE_BUBBLE_STREAM -> drawBubbleStream(canvas, cx, cy, color)
-            STYLE_NEON -> drawNeon(canvas, cx, h, color)
-            STYLE_BEAM -> drawBeam(canvas, cx, h, color)
+            STYLE_BUBBLE_STREAM -> drawBubbleStream(canvas, cx, cy, vw, vh, color)
+            STYLE_NEON -> drawNeon(canvas, cx, vh, color)
+            STYLE_BEAM -> drawBeam(canvas, cx, vh, color)
             STYLE_PLASMA -> drawPlasma(canvas, cx, cy, color)
             STYLE_QUANTUM_SPARKS -> drawQuantumSparks(canvas, cx, cy, color)
             STYLE_NEBULA -> drawNebula(canvas, cx, cy, color)
-            STYLE_DIGITAL_MATRIX -> drawDigitalMatrix(canvas, cx, h, color)
-            STYLE_GEOFLOW -> drawGeoFlow(canvas, cx, h, color)
+            STYLE_DIGITAL_MATRIX -> drawDigitalMatrix(canvas, cx, vw, vh, color)
+            STYLE_GEOFLOW -> drawGeoFlow(canvas, cx, vh, color)
         }
+
+        canvas.restore()
     }
 
     /**
@@ -795,11 +807,23 @@ class ChargingAnimationPreviewView @JvmOverloads constructor(
         textNumberPaint.textAlign = Paint.Align.RIGHT
     }
 
-    private fun drawBubbleStream(canvas: Canvas, cx: Float, cy: Float, color: Int) {
+    private fun drawBubbleStream(
+        canvas: Canvas,
+        cx: Float,
+        cy: Float,
+        vw: Float,
+        vh: Float,
+        color: Int
+    ) {
         sparkPaint.color = color
         particles.take(15).forEach { p ->
             sparkPaint.alpha = (p.alpha * 200 * rippleOpacity).toInt().coerceIn(0, 255)
-            canvas.drawCircle(cx + (p.x % 40f) - 20f, p.y % (height * 0.45f) + height * 0.45f, p.size * 1.5f, sparkPaint)
+            canvas.drawCircle(
+                cx + (p.x - 0.5f) * vw * 0.45f,
+                vh * (0.45f + p.y * 0.48f),
+                p.size * 1.5f,
+                sparkPaint
+            )
         }
         drawPreviewBadge(canvas, cx, cy, color, "CHARGING")
     }
@@ -863,14 +887,14 @@ class ChargingAnimationPreviewView @JvmOverloads constructor(
         drawPreviewBadge(canvas, cx, cy, color, "COSMIC")
     }
 
-    private fun drawDigitalMatrix(canvas: Canvas, cx: Float, h: Float, color: Int) {
+    private fun drawDigitalMatrix(canvas: Canvas, cx: Float, vw: Float, vh: Float, color: Int) {
         matrixPaint.color = color
         matrixPaint.textSize = 10f
         particles.take(12).forEach { p ->
             matrixPaint.alpha = (p.alpha * 240).toInt().coerceIn(0, 255)
-            canvas.drawText(p.char, p.x % (width * 0.8f) + width * 0.1f, p.y, matrixPaint)
+            canvas.drawText(p.char, vw * (0.1f + p.x * 0.8f), vh * (0.15f + p.y * 0.8f), matrixPaint)
         }
-        drawPreviewBadge(canvas, cx, h * 0.55f, color, "CYBER MATRIX")
+        drawPreviewBadge(canvas, cx, vh * 0.56f, color, "CYBER MATRIX")
     }
 
     private fun drawGeoFlow(canvas: Canvas, cx: Float, h: Float, color: Int) {

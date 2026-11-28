@@ -102,6 +102,17 @@ limitations under the License.
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="depth_wallpaper_category"
+        android:title="@string/dw_wallpaper_enabled_title">
+
+        <Preference
+            android:key="depth_wallpaper_settings"
+            android:title="@string/dw_wallpaper_enabled_title"
+            android:summary="@string/dw_wallpaper_enabled_global_summary"
+            android:fragment="mx.xperience.unicorn.fragments.lockscreen.DepthWallpaperSettings" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="liquid_glass_clock_category"
         android:title="@string/liquid_glass_clock_category_title">
 

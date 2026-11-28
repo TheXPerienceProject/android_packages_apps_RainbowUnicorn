@@ -41,4 +41,24 @@
     <string name="liquid_glass_shortcuts_title">Botones inferiores Liquid Glass</string>
     <string name="liquid_glass_shortcuts_summary">Estilizar los atajos inferiores con anillos de cristal translúcido</string>
     <string name="liquid_glass_clock_required_summary">Disponible mientras el reloj Liquid Glass esté activo</string>
+
+    <!-- Fondo de pantalla con profundidad (Global) -->
+    <string name="dw_file_header_select_title">Seleccionar sujeto de profundidad</string>
+    <string name="dw_file_header_select_summary">Seleccionar imagen PNG o foto del sujeto desde el almacenamiento.</string>
+    <string name="dw_wallpaper_enabled_title">Fondo con profundidad (Depth)</string>
+    <string name="dw_wallpaper_enabled_global_summary">Superpone el sujeto del fondo frente a cualquier reloj en pantalla de bloqueo</string>
+    <string name="dw_wallpaper_opacity_title">Opacidad del sujeto</string>
+    <string name="depth_wallpaper_offset_x_title">Desplazamiento horizontal</string>
+    <string name="depth_wallpaper_offset_y_title">Desplazamiento vertical</string>
+    <string name="dw_footer_text">Superpone el sujeto en primer plano delante de cualquier reloj de bloqueo.\n\nPuedes usar extracción automática desde el fondo actual o elegir una imagen PNG transparente / foto personalizada desde tu almacenamiento.</string>
+    <string name="dw_mode_title">Origen del sujeto</string>
+    <string name="dw_mode_auto">Automático (fondo de bloqueo actual)</string>
+    <string name="dw_mode_custom">Imagen de sujeto personalizada</string>
+    <string name="dw_reextract_title">Re-extraer sujeto</string>
+    <string name="dw_reextract_summary">Volver a generar el recorte del fondo de pantalla actual</string>
+    <string name="dw_reextract_done">Recorte de profundidad actualizado</string>
+    <string name="dw_scale_title">Escala del sujeto</string>
+    <string name="dw_subject_selected_summary">Sujeto personalizado guardado (toca para reemplazar)</string>
+    <string name="dw_subject_saved_toast">Sujeto de profundidad guardado</string>
+    <string name="dw_subject_error_toast">No se pudo decodificar la imagen seleccionada</string>
 </resources>

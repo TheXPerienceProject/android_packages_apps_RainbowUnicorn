@@ -1242,4 +1242,17 @@
     <string name="liquid_glass_shortcuts_title">Liquid glass shortcut buttons</string>
     <string name="liquid_glass_shortcuts_summary">Style lockscreen bottom shortcuts with translucent frosted rings</string>
     <string name="liquid_glass_clock_required_summary">Available while the Liquid Glass lockscreen clock is active</string>
+
+    <!-- Depth Wallpaper (Global) -->
+    <string name="dw_wallpaper_enabled_global_summary">Overlap subject cutout in front of any lockscreen clock</string>
+    <string name="dw_mode_title">Subject source</string>
+    <string name="dw_mode_auto">Auto (from lockscreen wallpaper)</string>
+    <string name="dw_mode_custom">Custom subject image</string>
+    <string name="dw_reextract_title">Re-extract subject</string>
+    <string name="dw_reextract_summary">Rebuild foreground cutout from current lockscreen wallpaper</string>
+    <string name="dw_reextract_done">Depth subject refreshed</string>
+    <string name="dw_scale_title">Subject scale</string>
+    <string name="dw_subject_selected_summary">Custom subject saved (tap to replace)</string>
+    <string name="dw_subject_saved_toast">Custom depth subject saved</string>
+    <string name="dw_subject_error_toast">Could not decode selected image</string>
 </resources>

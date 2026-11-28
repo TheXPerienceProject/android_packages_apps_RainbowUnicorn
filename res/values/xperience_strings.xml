@@ -1237,4 +1237,8 @@
     <string name="liquid_glass_clock_opacity_summary">Translucency of the tinted glass fill</string>
     <string name="liquid_glass_clock_rim_title">Specular rim intensity</string>
     <string name="liquid_glass_clock_rim_summary">Edge highlight thickness for the glass outline</string>
+    <string name="liquid_glass_widgets_title">Lockscreen glass info widget</string>
+    <string name="liquid_glass_widgets_summary">Show translucent battery bar and alarm/focus card below large clock</string>
+    <string name="liquid_glass_shortcuts_title">Liquid glass shortcut buttons</string>
+    <string name="liquid_glass_shortcuts_summary">Style lockscreen bottom shortcuts with translucent frosted rings</string>
 </resources>

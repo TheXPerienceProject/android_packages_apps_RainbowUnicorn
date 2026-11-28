@@ -134,6 +134,18 @@ limitations under the License.
             settings:min="20"
             settings:interval="5"
             settings:units="%" />
+
+        <mx.xperience.framework.preference.SystemSettingSwitchPreference
+            android:key="xpe_liquid_glass_widgets"
+            android:title="@string/liquid_glass_widgets_title"
+            android:summary="@string/liquid_glass_widgets_summary"
+            android:defaultValue="true" />
+
+        <mx.xperience.framework.preference.SystemSettingSwitchPreference
+            android:key="xpe_liquid_glass_shortcuts"
+            android:title="@string/liquid_glass_shortcuts_title"
+            android:summary="@string/liquid_glass_shortcuts_summary"
+            android:defaultValue="true" />
     </PreferenceCategory>
 
 </PreferenceScreen>

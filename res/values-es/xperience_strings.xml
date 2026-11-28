@@ -36,4 +36,8 @@
     <string name="liquid_glass_clock_opacity_summary">Translucidez del relleno tintado del reloj</string>
     <string name="liquid_glass_clock_rim_title">Intensidad del borde especular</string>
     <string name="liquid_glass_clock_rim_summary">Grosor del brillo en los contornos del cristal</string>
+    <string name="liquid_glass_widgets_title">Widget de cristal en pantalla de bloqueo</string>
+    <string name="liquid_glass_widgets_summary">Mostrar barra de batería y estado/enfoque translúcidos debajo del reloj grande</string>
+    <string name="liquid_glass_shortcuts_title">Botones inferiores Liquid Glass</string>
+    <string name="liquid_glass_shortcuts_summary">Estilizar los atajos inferiores con anillos de cristal translúcido</string>
 </resources>

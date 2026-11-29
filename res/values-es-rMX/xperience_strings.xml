@@ -1020,4 +1020,6 @@
     <string name="charging_animation_show_on_aod_title">Mostrar en pantalla ambiental (AOD)</string>
     <string name="charging_animation_show_on_aod_summary">Reproducir la animación al conectarlo mientras la pantalla está en modo ambiental o siempre encendida</string>
     <!-- One UI 9 Design & Physics -->
+    <!-- Liquid Glass Lockscreen Clock -->
+    <!-- Depth Wallpaper (Global) -->
 </resources>

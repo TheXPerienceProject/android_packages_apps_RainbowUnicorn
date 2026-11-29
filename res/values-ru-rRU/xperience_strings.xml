@@ -14,111 +14,614 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <!-- App Title -->
     <!-- Categories -->
+    <string name="button_title">Кнопки</string>
+    <string name="misc_title">Прочее</string>
+    <string name="misc_summary">подмена данных, анимации</string>
+    <string name="statusbar_title">Строка состояния / Быстрые настройки</string>
+    <string name="statusbar_summary">Часы, оператор, значки состояния</string>
+
     <!-- General strings -->
+    <string name="ok">ОК</string>
+    <string name="reset">Сбросить</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="default_string">По умолчанию</string>
+    <string name="disabled">Отключено</string>
+
     <!-- Units -->
+    <string name="unit_seconds">секунд</string>
+    <string name="unit_milliseconds">миллисекунд</string>
+
     <!-- Custom seekbar -->
+    <string name="custom_seekbar_value">Значение: <xliff:g id="v">%s</xliff:g></string>
+    <string name="custom_seekbar_default_value">По умолчанию</string>
+    <string name="custom_seekbar_default_value_to_set">По умолчанию: <xliff:g id="v">%s</xliff:g>\nУдерживайте для установки</string>
+    <string name="custom_seekbar_default_value_is_set">Установлено значение по умолчанию</string>
+
     <!-- Statusbar Items -->
+    <string name="sb_icons">Значки строки состояния</string>
+    <string name="statusbar_items_category">Элементы строки состояния</string>
+
     <!-- Status bar - icons -->
+    <string name="status_bar_icons_title">Значки строки состояния</string>
+
     <!-- 4G icon -->
+    <string name="show_fourg_icon_title">Значок 4G</string>
+    <string name="show_fourg_icon_summary">Отображать значок 4G вместо LTE в индикаторе сети</string>
+
     <!-- Battery customizations -->
+    <string name="battery_settings_title">Настройки батареи</string>
+    <string name="battery_settings_summary">Управление поведением и стилем значка батареи в строке состояния</string>
+    <string name="battery_options">Батарея</string>
+    <string name="battery_style_title">Стиль батареи</string>
+    <string name="battery_style_port">Вертикальный</string>
+    <string name="battery_style_circle">Круг</string>
+    <string name="battery_style_landscape">Горизонтальный</string>
+    <string name="battery_style_landscape_reversed">Горизонтальный (перевёрнутый)</string>
+    <string name="battery_style_text">Текст</string>
+    <string name="battery_percent_title">Показывать проценты</string>
+    <string name="battery_percent_summary">Всегда показывать процент заряда рядом со значком</string>
+    <string name="battery_percent_inside_title">Проценты внутри значка</string>
+    <string name="battery_percent_inside_summary">Отображать процент заряда внутри значка батареи</string>
+    <string name="show_battery_percent_charging_title">Проценты при зарядке</string>
+    <string name="show_battery_percent_charging_summary">Принудительно показывать процент заряда рядом со значком во время зарядки</string>
+
     <!-- Status bar - Battery -->
+    <string name="status_bar_battery_title">Индикатор батареи</string>
+    <string name="status_bar_battery_style_title">Стиль значка батареи</string>
+    <string name="status_bar_battery_style_icon_landscape">Горизонтальный значок</string>
+    <string name="status_bar_battery_style_circle">Круг</string>
+    <string name="status_bar_battery_style_dotted_circle">Пунктирный круг</string>
+    <string name="status_bar_battery_style_text">Текст</string>
+    <string name="status_bar_battery_style_capsule">Капсула</string>
+    <string name="status_bar_battery_style_pill">Таблетка</string>
+    <string name="status_bar_battery_style_hex">Шестиугольник</string>
+    <string name="status_bar_battery_style_wave">Волна</string>
+
     <!-- Status bar - Battery percentage -->
+    <string name="status_bar_battery_percentage_title">Процент заряда батареи</string>
+    <string name="status_bar_battery_percentage_default">Скрыто</string>
+    <string name="status_bar_battery_percentage_text_inside">Внутри значка</string>
+    <string name="status_bar_battery_percentage_text_next">Рядом со значком</string>
+
     <!-- Battery saver -->
+    <string name="battery_saver_refresh_rate_title">Снижать частоту обновления</string>
+    <string name="battery_saver_refresh_rate_summary">Использовать частоту обновления экрана 60 Гц для экономии заряда при включённом режиме энергосбережения</string>
+    <string name="battery_saver_refresh_rate_disabled_summary">Включена максимальная частота обновления</string>
+
     <!-- Screen Off animation -->
+    <string name="screen_off_animation_title">Анимация выключения экрана</string>
+    <string name="screen_off_animation_default">По умолчанию</string>
+    <string name="screen_off_animation_scale">Масштаб</string>
+    <string name="screen_off_animation_iris">Диафрагма</string>
+    <string name="screen_off_animation_desaturate">Обесцвечивание</string>
+    <string name="screen_off_animation_shutter">Затвор</string>
+
     <!-- Status bar max notification -->
     <!-- Notification count -->
+    <string name="statusbar_notif_count_title">Счётчик уведомлений</string>
+    <string name="statusbar_notif_count_summary">Отображать количество непрочитанных уведомлений</string>
+    <string name="status_bar_quick_pull_down_title">Быстрое раскрытие</string>
+    <string name="status_bar_quick_pull_down_summary">%1$s строки состояния открывает панель быстрых настроек</string>
     <string name="status_bar_quick_pull_down_off">Выключено</string>
+    <string name="status_bar_quick_pull_down_right">Правая сторона</string>
+    <string name="status_bar_quick_pull_down_left">Левая сторона</string>
+    <string name="status_bar_quick_pull_down_both">Обе стороны</string>
+
     <!-- Statusbar colored icons -->
+    <string name="statusbar_colored_icons_title">Цветные значки</string>
+    <string name="statusbar_colored_icons_summary">Использовать оригинальные значки приложений для уведомлений в строке состояния</string>
+
     <!-- Game Space -->
+    <string name="game_space_title">Игровое пространство</string>
+    <string name="game_space_summary">Расширенные возможности для игр</string>
+
     <!-- Per-app volume -->
+    <string name="app_volume">Громкость приложений</string>
+    <string name="app_volume_title">Громкость для каждого приложения</string>
+    <string name="app_volume_summary">Показывать кнопку регулировки громкости приложений в панели громкости</string>
+
     <!-- Themes -->
+    <string name="themes_icons_category">Значки</string>
+    <string name="themes_animations_category">Анимации</string>
+    <string name="themes_udfps_animation_title">Анимация сканера отпечатка</string>
+    <string name="themes_udfps_animation_summary">Выбор стиля анимации подэкранного сканера отпечатков</string>
+    <string name="themes_udfps_icon_title">Значок сканера отпечатка</string>
+    <string name="themes_udfps_icon_summary">Выбор стиля значка подэкранного сканера отпечатков</string>
+
     <!-- Access QS on lockscreen -->
+    <string name="show_qs_on_secure_keyguard_title">Быстрые настройки</string>
+    <string name="show_qs_on_secure_keyguard_summary">Разрешить открытие быстрых настроек на защищённом экране блокировки</string>
+
     <!-- Miscellaneous -->
+    <string name="miscellaneous_spoofing_category">Подмена данных</string>
+
     <!-- Keybox -->
+    <string name="keybox_title">Keybox</string>
+    <string name="keybox_summary">Управление данными keybox устройства</string>
+    <string name="keybox_data_title">Загрузить данные keybox</string>
+    <string name="keybox_data_summary">Выберите XML-файл keybox для загрузки</string>
+    <string name="keybox_data_summary_loaded">Загружен keybox %1$s (%2$d серт., %3$s)</string>
+    <string name="keybox_data_loaded_summary">Загружен keybox %1$s (%2$d серт., %3$s)</string>
+    <string name="keybox_data_delete_title">Удалить данные keybox</string>
+    <string name="keybox_data_delete_summary">Удалить текущие загруженные данные keybox</string>
+    <string name="keybox_delete_content_description">Очистить данные keybox</string>
+    <string name="keybox_toast_invalid_file_selected">Выбран не XML-файл. Укажите корректный XML-файл keybox.</string>
+    <string name="keybox_toast_missing_data">Некорректный XML-файл keybox: отсутствуют обязательные поля</string>
+    <string name="keybox_toast_file_loaded">Keybox загружен</string>
+    <string name="keybox_toast_file_cleared">Keybox очищен</string>
+    <string name="keybox_data_loaded">Данные keybox успешно загружены</string>
+    <string name="keybox_data_cleared">Данные keybox очищены</string>
+    <string name="keybox_data_error">Не удалось загрузить данные keybox</string>
+    <string name="keybox_data_invalid">Некорректный XML-файл keybox</string>
+
     <!-- PIF -->
+    <string name="pif_title">Play Integrity</string>
+    <string name="pif_summary">Управление данными Play Integrity устройства для сервисов Google Play</string>
+    <string name="pif_data_title">Выбрать PIF JSON для подмены</string>
+    <string name="pif_data_summary">Выберите PIF JSON для подмены параметров аттестации сервисов Google Play и Play Маркета. Нажмите кнопку удаления, чтобы сбросить параметры и использовать динамические значения PIF по умолчанию.</string>
+    <string name="pif_data_delete_title">Удалить данные PIF</string>
+    <string name="pif_data_delete_summary">Удалить текущие загруженные данные PIF</string>
+    <string name="pif_data_loaded">Данные PIF успешно загружены</string>
+    <string name="pif_data_loaded_summary">Загружено параметров: %1$d (%2$s)</string>
+    <string name="pif_data_cleared">Данные PIF очищены</string>
+    <string name="pif_data_error">Не удалось загрузить данные PIF</string>
+    <string name="pif_data_invalid">Некорректный JSON-файл PIF</string>
+    <string name="pif_data_summary_loaded">Загружены данные PIF: %1$d параметров (%2$s)</string>
+    <string name="pif_delete_content_description">Очистить данные PIF</string>
+    <string name="pif_toast_invalid_file_selected">Выбран не JSON-файл. Укажите корректный PIF JSON.</string>
+    <string name="pif_toast_file_loaded">PIF JSON загружен</string>
+    <string name="pif_toast_file_cleared">PIF JSON очищен</string>
+
     <!-- Miscellaneous/Spoofing/Play Integrity fix JSON update -->
+    <string name="toast_spoofing_success">Файл pif.json успешно загружен. Подмена устройства как %1$s для Play Integrity.</string>
+    <string name="toast_spoofing_failure">Не удалось подменить свойства устройства.</string>
+    <string name="update_pif_json_title">Обновить Play Integrity Fix</string>
+    <string name="update_pif_json_summary">Обновить параметры подмены PIF (требуется подключение к интернету)</string>
+    <string name="show_pif_properties_title">Свойства Play Integrity Fix</string>
+    <string name="show_pif_properties_summary">Показать все текущие установленные свойства PIF</string>
+    <string name="error_loading_properties">Ошибка загрузки свойств PIF</string>
+    <string name="pif_spoofing_title">Выбрать JSON-файл PIF</string>
+    <string name="pif_spoofing_summary">Выберите JSON-файл PIF для подмены Play Integrity</string>
+
     <!-- PIF Download Strings -->
+    <string name="download_pif_content_description">Загрузить PIF с нашего API</string>
+    <string name="pif_toast_download_success">Данные PIF успешно загружены</string>
+    <string name="pif_toast_download_error">Не удалось загрузить данные PIF</string>
+    <string name="pif_toast_no_internet">Нет подключения к интернету</string>
+    <string name="pif_toast_invalid_json">Получен некорректный JSON</string>
+
     <!-- GMS cert chain -->
+    <string name="gms_cert_chain_title">Отключить принудительный Strong Integrity</string>
+    <string name="gms_cert_chain_summary">Принудительная проверка Strong Integrity нарушает работу таких приложений, как Google Pay; включение этого параметра исправляет их работу.</string>
+
     <!-- Play Integrity restriction -->
+    <string name="pi_restrict_to_gms_title">Ограничить подмену Play Integrity</string>
+    <string name="pi_restrict_to_gms_summary">Когда включено, подмена keybox применяется только к пакетам Google Play Integrity. Отключите, чтобы разрешить подмену keybox для всех приложений.</string>
+
     <!-- Google Photos Spoof -->
+    <string name="gphotos_spoof_title">Безлимитное хранилище Google Фото</string>
+    <string name="gphotos_spoof_summary">Подменять устройство как Pixel XL только для Google Фото, чтобы получить безлимитное резервное копирование</string>
+
     <!-- Miscellaneous/Spoofing/Per-app spoofing -->
+    <string name="gameprops_title">Подмена GameProps для игр</string>
+    <string name="gameprops_summary">Включает индивидуальную подмену устройства для игр</string>
+    <string name="gameprops_load_json_title">Выбрать JSON-файл GameProps</string>
+    <string name="gameprops_load_json_summary">Выберите JSON-файл для подмены дополнительных игр</string>
+
     <!-- Vbmeta hash attestation -->
+    <string name="vbmeta_attestation_title">Автоисправление проверки VBMeta</string>
+    <string name="vbmeta_attestation_summary">Выполнять аттестацию ключей для генерации хэша Verified Boot при загрузке. Требуется перезагрузка.</string>
+
     <!-- Lock screen -->
+    <string name="lock_screen_interface_category">Интерфейс</string>
+    <string name="lock_screen_charging_stats_title">Статистика зарядки</string>
+    <string name="lock_screen_charging_stats_summary">Показывать силу тока, напряжение, мощность и температуру во время зарядки</string>
+
     <!-- Double tap to sleep on status bar or lockscreen -->
+    <string name="status_bar_double_tap_to_sleep_title">Двойное нажатие для сна</string>
+    <string name="status_bar_double_tap_to_sleep_summary">Дважды коснитесь строки состояния или экрана блокировки, чтобы выключить экран</string>
+
     <!-- more misc-->
+    <string name="quick_settings_miscellaneous_category">Прочие настройки быстрой панели</string>
+    <string name="quick_settings_bluetooth_show_dialog_title">Диалог плитки Bluetooth</string>
+    <string name="quick_settings_bluetooth_show_dialog_summary">Открывать диалоговое окно или переключать Bluetooth при нажатии на плитку</string>
+
     <!-- Ongoing action chip -->
+    <string name="ongoing_progress_settings_title">Индикатор действий в строке состояния</string>
+    <string name="ongoing_progress_settings_summary">Настройки индикатора текущих действий в строке состояния</string>
+    <string name="ongoing_action_chip_title">Индикатор текущих действий</string>
+    <string name="ongoing_action_chip_summary">Показывать индикатор прогресса в строке состояния для текущих действий, например загрузок</string>
+    <string name="ongoing_action_chip_opacity_title">Прозрачность индикатора прогресса</string>
+    <string name="ongoing_action_chip_opacity_summary">Настройка прозрачности плашки индикатора прогресса</string>
+    <string name="compact_progress_mode_title">Компактный индикатор прогресса</string>
+    <string name="compact_progress_mode_summary">Использовать компактный круглый индикатор для текущих действий</string>
+    <string name="show_media_progress_title">Показывать прогресс воспроизведения</string>
+    <string name="show_media_progress_summary">Отображать прогресс воспроизведения медиа в строке состояния</string>
+    <string name="progress_footer_text">
+    Индикатор прогресса в строке состояния в реальном времени отображает состояние воспроизведения медиа и активных загрузок/отправок.
+    - 🎵 Прогресс медиа:
+    • Отображает прогресс воспроизведения музыки и видео.
+    • Одиночное нажатие открывает управление воспроизведением (предыдущий/следующий трек).
+    • Двойное нажатие включает или ставит на паузу.
+    • Свайп влево переключает на предыдущий трек.
+    • Свайп вправо переключает на следующий трек.
+    • Долгое нажатие открывает медиаплеер.
+    - 📥 Прогресс загрузки и отправки:
+    • Показывает прогресс текущих загрузок и выгрузок файлов.
+    • Автоматически скрывается при отсутствии активных передач.
+    • Одиночное нажатие открывает приложение, выполняющее загрузку.
+    Индикатор динамически переключается между медиа и загрузками, всегда отображая самую актуальную информацию.
+    </string>
+
     <!-- Bluetooth -->
+    <string name="status_bar_bluetooth_battery_title">Заряд Bluetooth-устройств</string>
+    <string name="status_bar_bluetooth_battery_summary">Отображать уровень заряда подключённого Bluetooth-устройства, если поддерживается</string>
+
     <!-- Sidebar -->
+    <string name="sidebar_title">Боковая панель</string>
+    <string name="sidebar_summary">Быстрое открытие приложений в плавающем окне</string>
+
     <!-- Freeform launch mode -->
+    <string name="freeform_launch_mode_title">Плавающие окна</string>
+    <string name="freeform_launch_mode_1">Встроенный режим AOSP</string>
+    <string name="freeform_launch_mode_2">LMOFreeForm</string>
+
     <!-- Network traffic -->
+    <string name="network_traffic_settings_title">Индикатор сетевого трафика</string>
+    <string name="network_traffic_settings_summary">Отображение и настройка текущей скорости сетевого трафика</string>
+    <string name="network_traffic_location_title">Расположение</string>
+    <string name="network_traffic_location_disable">Отключено</string>
+    <string name="network_traffic_location_statusbar">Строка состояния</string>
+    <string name="network_traffic_location_quick_statusbar">Панель быстрых настроек</string>
+    <string name="network_traffic_mode_title">Режим отображения</string>
+    <string name="network_traffic_mode_up">Только исходящий</string>
+    <string name="network_traffic_mode_down">Только входящий</string>
+    <string name="network_traffic_mode_all">Исходящий и входящий</string>
+    <string name="network_traffic_autohide">Автоскрытие</string>
+    <string name="network_traffic_autohide_summary">Скрывать индикатор трафика при отсутствии активности</string>
+    <string name="network_traffic_autohide_kilobits">Кбит/с</string>
+    <string name="network_traffic_autohide_kilobytes">КБ/с</string>
+    <string name="network_traffic_autohide_threshold">Порог неактивности</string>
+    <string name="network_traffic_refresh_interval_title">Интервал обновления</string>
+    <string name="network_traffic_refresh_interval_summary">Период, через который пересчитывается скорость</string>
+    <string name="network_traffic_units_title">Единицы измерения трафика</string>
+    <string name="network_traffic_units_bits">Биты в секунду (бит/с)</string>
+    <string name="network_traffic_units_kilobits">Килобиты в секунду (Кбит/с)</string>
+    <string name="network_traffic_units_megabits">Мегабиты в секунду (Мбит/с)</string>
+    <string name="network_traffic_units_bytes">Байты в секунду (Б/с)</string>
+    <string name="network_traffic_units_kilobytes">Килобайты в секунду (КБ/с)</string>
+    <string name="network_traffic_units_megabytes">Мегабайты в секунду (МБ/с)</string>
     <string name="network_traffic_hidearrow">Скрыть стрелки</string>
     <string name="network_traffic_hidearrow_summary">Скрыть стрелки индикатора сетевого трафика</string>
+
+    <string name="colors_title">Цвета</string>
+    <string name="fonts_title">Шрифты</string>
+    <string name="fonts_summary">XPERIENCE123\nABCDEFGHIJKL\n0123456789</string>
+    <string name="theme_customization_lock_clock_title">Циферблат часов</string>
+    <string name="theme_customization_lock_clock_summary">Настройка внешнего вида часов на экране блокировки</string>
+
     <!-- Font styles -->
+    <string name="font_styles_title">Стили шрифта</string>
+    <string name="font_styles_summary">Изменение системного шрифта</string>
+    <string name="font_preview_text">Съешь ещё этих\nмягких французских\nбулок, да выпей чаю\n\nАБВГДЕЁЖЗИЙКЛ\nМНОПРСТУФХЦЧШ\nЩЪЫЬЭЮЯ\nабвгдеёжзийкл\nмнопрстуфхцчшщъ\nыьэюя\n1234567890</string>
+    <string name="apply_button_text">Применить</string>
+    <string name="font_picker_select_font">Выбрать шрифт</string>
+    <string name="font_default_title">Системный по умолчанию</string>
+    <string name="font_active_badge">Активен</string>
+    <string name="font_preview_sample_line">Аа Бб Вв · Съешь ещё этих булок 123456</string>
+    <string name="font_search_hint">Поиск шрифтов</string>
+    <string name="font_apply_success">Шрифт применён: %1$s</string>
+    <string name="font_apply_failed">Не удалось применить шрифт. Попробуйте снова или перезагрузите устройство.</string>
+
     <!-- Lockscreen Clock Highlight Guide -->
+    <string name="ls_clock_face_highlight_text">Проведите влево или вправо для предпросмотра стилей часов</string>
+
     <!-- Lockscreen Clock Revamp -->
+    <string name="ls_clock_custom_font_not_supported">Выбранные часы не поддерживают пользовательские шрифты</string>
+    <string name="lockscreen_settings_title">Экран блокировки</string>
+    <string name="lockscreen_settings_summary">Настройка интерфейса экрана блокировки</string>
+
     <!-- AOD custom image -->
+    <string name="lockscreen_title">Экран блокировки</string>
+    <string name="lockscreen_custom_image_enabled_title">Изображение AOD на экране блокировки</string>
+    <string name="lockscreen_custom_image_title">Изображение AOD</string>
+    <string name="lockscreen_custom_image_summary">Установить собственное изображение AOD для экрана блокировки</string>
+    <string name="lockscreen_custom_image_pick_summary">Выбрать изображение AOD из галереи</string>
+
     <!-- Depth Wallpaper -->
+    <string name="dw_file_header_select_title">Выбрать объект для обоев с глубиной</string>
+    <string name="dw_file_header_select_summary">Выбрать изображение объекта переднего плана из памяти устройства.</string>
+    <string name="dw_wallpaper_enabled_title">Обои с глубиной</string>
+    <string name="dw_wallpaper_enabled_summary">Включить эффект глубины обоев в стиле iOS. Требуется изображение объекта.</string>
+    <string name="dw_wallpaper_opacity_title">Прозрачность обоев с глубиной</string>
+    <string name="depth_wallpaper_offset_x_title">Смещение по горизонтали</string>
+    <string name="depth_wallpaper_offset_y_title">Смещение по вертикали</string>
+    <string name="dw_footer_text">
+        Функция обоев с глубиной, вдохновлённая сегментацией объектов в iOS, позволяет накладывать объект переднего плана поверх часов на экране блокировки для создания эффекта объёма.\n\nЧтобы настроить обои с глубиной:\n1. Установите обои с объектом или фоном, поверх которого должен находиться объект.\n2. Выберите изображение объекта — оно будет отображаться поверх часов экрана блокировки.\n3. Настройте смещение и прозрачность по своему вкусу.
+    </string>
+
     <!-- Lockscreen categories -->
-    <!-- Lockscreen widgets  -->
+    <string name="lockscreen_interface_category">Интерфейс</string>
+
+    <!-- Lockscreen widgets -->
+    <string name="lockscreen_widgets_title">Виджеты экрана блокировки</string>
+    <string name="lockscreen_widgets_enabled_title">Включить виджеты экрана блокировки</string>
+    <string name="lockscreen_widgets_enabled_summary">Добавить виджеты на экран блокировки</string>
+    <string name="lockscreen_display_widgets_title">Виджет сведений об устройстве</string>
+    <string name="lockscreen_display_widgets_summary">Показывать виджет с информацией об устройстве на экране блокировки</string>
+    <string name="large_widgets_category_title">Большие виджеты</string>
+    <string name="main_custom_widgets1">Большой виджет 1</string>
+    <string name="main_custom_widgets2">Большой виджет 2</string>
+    <string name="mini_widgets_category_title">Мини-виджеты</string>
+    <string name="custom_widgets1">Мини-виджет 1</string>
+    <string name="custom_widgets2">Мини-виджет 2</string>
+    <string name="custom_widgets3">Мини-виджет 3</string>
+    <string name="custom_widgets4">Мини-виджет 4</string>
+    <string name="camera">Камера</string>
+    <string name="clock_timer">Часы/Таймер</string>
+    <string name="calculator">Калькулятор</string>
+    <string name="gallery">Галерея</string>
+    <string name="media">Медиаплеер</string>
+    <string name="torch">Фонарик</string>
+    <string name="controls_media_button_play">Воспроизвести</string>
+    <string name="weather">Погода</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="data">Мобильные данные</string>
+    <string name="ringer">Звонок</string>
+    <string name="bt">Bluetooth</string>
+    <string name="hotspot">Точка доступа</string>
+    <string name="wallet">Кошелёк</string>
+    <string name="lockscreen_shortcut_qr">Сканер QR-кодов</string>
+
     <!-- Weather -->
+    <string name="weather_settings_title">Настройки погоды</string>
+    <string name="weather_settings_summary">Настройка набора значков и погодного сервиса</string>
+    <string name="lockscreen_weather_category">Погода</string>
+    <string name="lockscreen_weather_title">Сводка погоды</string>
+    <string name="lockscreen_weather_summary">Отображать текущие данные о погоде</string>
+    <string name="lockscreen_weather_enabled_info">Требуется включённый сервис погоды</string>
+    <string name="lockscreen_weather_location_title">Текущее местоположение</string>
+    <string name="lockscreen_weather_location_summary">Показывать текущее местоположение для погоды</string>
+    <string name="lockscreen_weather_text_title">Текущие условия</string>
+    <string name="lockscreen_weather_text_summary">Показывать текстовое описание погодных условий</string>
+    <string name="lockscreen_weather_style_title">Стиль Pixel</string>
+    <string name="lockscreen_weather_style_summary">Отображать погоду отдельной строкой</string>
+
     <!-- AOD Settings -->
+    <string name="aod_display_category_title">Always-On Display</string>
+    <string name="aod_pulse_category_title">Пульсация / Doze</string>
+
     <!-- Statusbar Clock background chip -->
+    <string name="statusbar_clock_chip_title">Фоновая плашка</string>
+    <string name="statusbar_clock_chip_summary">Показывать акцентную плашку позади часов</string>
+    <string name="solid_accent">Сплошной акцентный цвет</string>
+    <string name="outline">Контур</string>
+    <string name="solid_accent_gradient">Сплошной акцентный градиент</string>
+    <string name="solid_gradient">Сплошной боковой градиент</string>
+    <string name="solid_gradient_corner">Сплошной резкий акцентный градиент</string>
+    <string name="solid_gradient_void">Тёмный градиент (Void)</string>
+    <string name="solid_gradient_neumorph">Неоморфный градиент</string>
+    <string name="solid_gradient_stroke">Резкая градиентная обводка</string>
+    <string name="solid_accent_transperent">Полупрозрачный акцент</string>
+    <string name="solid_gradient_light">Светлый градиент</string>
+    <string name="solid_gradient_shape">Резкий угловой градиент</string>
+    <string name="solid_gradient_void_light">Светлый градиент (Void)</string>
+
     <!-- Custom Clock Style -->
+    <string name="lockscreen_clock_category_title">Часы экрана блокировки</string>
+    <string name="lockscreen_clock_category_summary">Настройка стилей часов на экране блокировки</string>
+    <string name="custom_clock_style">Пользовательский стиль часов</string>
+
     <!-- Doze settings -->
+    <string name="doze_display_title">Активный экран</string>
+    <string name="doze_display_summary">Параметры активного экрана (Ambient Display)</string>
+
+    <string name="qs_header_needs_gallery">Необходимо установить приложение «Галерея»!</string>
+
+    <string name="custom_aod_image_not_supported">Текущий стиль часов не поддерживает пользовательские изображения</string>
+    <string name="custom_aod_image_not_set">Нажмите, чтобы выбрать изображение</string>
+    <string name="custom_aod_image_saved">Изображение успешно сохранено</string>
+    <string name="custom_aod_image_save_failed">Не удалось сохранить изображение</string>
+    <string name="custom_aod_image_save_error">Ошибка при сохранении изображения</string>
+
     <!-- Now Bar -->
+    <string name="keyguard_now_bar_enabled_title">Now Bar</string>
+    <string name="keyguard_now_bar_enabled_summary">Включить виджеты Now Bar на экране блокировки</string>
+
     <!-- Nowbar height -->
+    <string name="now_bar_height_title">Высота Nowbar</string>
+    <string name="now_bar_height_summary">Настройка высоты панели Nowbar</string>
+
     <!-- AOD wallpaper -->
+    <string name="aod_wallpaper_title">Обои на AOD</string>
+    <string name="aod_wallpaper_summary">Показывать обои при включённом Always-On Display</string>
+
+    <string name="default_clock_name">Часы по умолчанию</string>
+
     <!-- Peek Display -->
+    <string name="peek_display_notifications_title">Peek Display</string>
+    <string name="peek_display_notifications_summary">Включить минималистичный стиль уведомлений на экране блокировки</string>
+    <string name="peek_display_location_title">Расположение Peek Display</string>
+    <string name="peek_display_bottom_margin_title">Верхний отступ Peek Display (снизу)</string>
     <string name="top">Сверху</string>
     <string name="bottom">Снизу</string>
+
     <!-- Peek Display Styles -->
+    <string name="peek_display_minimalist">Минималистичный</string>
+    <string name="peek_display_style_title">Стиль Peek Display</string>
+
     <!-- Wallpaper Styles -->
+    <string name="wallpaper_settings_title">Стили обоев</string>
+    <string name="wallpaper_settings_summary">Настройка стилей и эффектов обоев</string>
+    <string name="wallpaper_blur_title">Размытие обоев</string>
+    <string name="wallpaper_blur_summary">Включить или отключить эффект размытия обоев</string>
+    <string name="wallpaper_blur_filter">Стиль размытия обоев</string>
+    <string name="wallpaper_dim_title">Затемнение обоев</string>
+    <string name="wallpaper_dim_level_title">Уровень затемнения обоев</string>
+    <string name="wallpaper_dim_level_summary">Настройка степени затемнения обоев</string>
+    <string name="glass_blur">Стеклянное размытие</string>
+    <string name="frosted_blur">Матовое размытие</string>
+    <string name="wallpaper_styles_footer">
+        Для корректной работы стилей обоев устанавливайте обои для экрана блокировки и главного экрана отдельно.\nМожно использовать одно и то же изображение, но не применяйте его одновременно к обоим экранам.\nЭто необязательно при выборе варианта «Оба» для эффектов размытия и затемнения.
+    </string>
+    <string name="monet_engine_color_source_both">Оба (по умолчанию)</string>
+    <string name="monet_engine_color_source_home">Обои главного экрана</string>
+    <string name="monet_engine_color_source_lock">Обои экрана блокировки</string>
+
     <!-- Lockscreen Widgets Styles -->
+    <string name="lockscreen_widgets_style_title">Стиль виджетов экрана блокировки</string>
+    <string name="lockscreen_widgets_style1">Material (скруглённый)</string>
+    <string name="lockscreen_widgets_style2">Material (квадратный)</string>
+    <string name="lockscreen_widgets_style3">Полупрозрачный (квадратный)</string>
+    <string name="lockscreen_widgets_style4">Полупрозрачный (скруглённый)</string>
+    <string name="lockscreen_widgets_transparency_title">Прозрачность полупрозрачных виджетов</string>
+    <string name="lockscreen_widgets_transparency_summary">Настройка уровня прозрачности виджетов в полупрозрачном стиле</string>
+
     <!-- Apply Button -->
+    <string name="apply_change_button_title">Применить</string>
+
     <!-- WiFi Standard icon -->
+    <string name="wifi_standard_icon_title">Стандарт Wi-Fi</string>
+    <string name="wifi_standard_icon_summary">Показывать стандарт Wi-Fi рядом со значком уровня сигнала</string>
+
     <!-- Monet settings -->
+    <string name="monet_settings">Настройки Monet</string>
+    <string name="monet_settings_title">Персонализация Monet</string>
+    <string name="monet_settings_sammary">Настройка движка динамических тем</string>
+    <string name="monet_engine_custom_color_title">Цвет акцента</string>
+    <string name="monet_engine_custom_color_summary">Выберите пользовательский акцентный цвет</string>
+    <string name="monet_engine_custom_bgcolor_title">Цвет фона</string>
+    <string name="monet_engine_custom_bgcolor_summary">Выберите пользовательский цвет фона</string>
+    <string name="monet_engine_color_override_title">Свой цвет</string>
+    <string name="monet_engine_luminance_factor_title">Яркость</string>
+    <string name="monet_engine_luminance_factor_summary">Более высокие значения дают более светлые оттенки</string>
+    <string name="monet_engine_chroma_factor_title">Насыщенность</string>
+    <string name="monet_engine_chroma_factor_summary">Более высокие значения дают более насыщенные цвета</string>
+    <string name="monet_engine_whole_palette_title">Вся палитра</string>
+    <string name="monet_engine_whole_palette_summary">Применять настройки яркости и насыщенности также ко вторичным цветам</string>
+    <string name="monet_engine_tint_background_title">Оттенок фона</string>
+    <string name="monet_engine_tint_background_summary">Применять настройки яркости и насыщенности к цветам фона</string>
+    <string name="monet_engine_style_title">Стиль темы</string>
+    <string name="monet_engine_style_tonal_spot">Тональный (по умолчанию)</string>
+    <string name="monet_engine_style_vibrant">Яркий</string>
+    <string name="monet_engine_style_expressive">Выразительный</string>
+    <string name="monet_engine_style_spritz">Приглушённый</string>
+    <string name="monet_engine_style_rainbow">Радужный</string>
+    <string name="monet_engine_style_fruit_salad">Фруктовый салат</string>
+    <string name="monet_engine_style_content">Контент</string>
+    <string name="monet_engine_style_monochromatic">Монохромный</string>
+    <string name="monet_engine_color_source_title">Источник цвета</string>
+    <string name="monet_engine_color_source_preset">Предустановка</string>
+    <string name="monet_engine_wallpaper_color_title">Выбрать другой акцентный цвет из обоев</string>
+    <string name="monet_engine_wallpaper_color_summary">Выбор цвета из обоев</string>
+    <string name="monet_engine_wallpaper_color_not_available">Недоступно</string>
+
     <!-- Island Notification -->
+    <string name="island_notification_title">Уведомления в стиле Island</string>
+    <string name="island_notification_summary">Показывать всплывающие уведомления в стиле Dynamic Island</string>
+    <string name="island_notification_footer_text">
+        Функция уведомлений Island, вдохновлённая Dynamic Island из iOS, превращает всплывающие уведомления Android в компактную панель быстрого доступа.\n\nЭлементы управления Island включают следующие возможности:\n1. Коснитесь уведомления Island, чтобы быстро ответить на вызов.\n2. Удерживайте уведомление Island, чтобы отклонить вызов.\n3. Удерживайте уведомление Island, чтобы развернуть предпросмотр уведомления.
+    </string>
+
     <!--Statusbar RR -->
+    <string name="show_refresh_rate_title">Частота обновления экрана</string>
+    <string name="show_refresh_rate_summary">Отображает текущую частоту обновления (Гц) в строке состояния.</string>
+
     <!-- Dynamic island-->
+    <string name="dynamic_island">Dynamic Island (Бета)</string>
+    <string name="dynamic_island_summary">Динамический остров в стиле iOS. Пока отображается только при воспроизведении музыки, но будет развиваться со временем.</string>
+
     <!-- Battery adviser -->
+    <string name="battery_adviser">Советник по батарее</string>
+    <string name="battery_adviser_summary">Нагрузка на систему и прогноз состояния батареи</string>
+
     <!-- Power menu -->
+    <string name="power_menu_title">Меню питания</string>
+    <string name="power_menu_summary">Настройка параметров меню питания</string>
+    <string name="power_menu_actions_title">Действия</string>
+    <string name="power_menu_screenshot_title">Снимок экрана</string>
+    <string name="power_menu_screenshot_summary">Удерживайте для создания снимка области экрана</string>
+    <string name="power_menu_advanced_title">Расширенное меню перезагрузки</string>
+    <string name="power_menu_airplane_title">Режим полёта</string>
+    <string name="power_menu_torch_title">Фонарик</string>
+    <string name="power_menu_settings_title">Настройки</string>
+    <string name="power_menu_lockdown_title">Блокировка</string>
+    <string name="power_menu_lockdown_unavailable">Блокировка недоступна, так как защита экрана не установлена</string>
+    <string name="power_menu_soundpanel_title">Панель громкости</string>
+    <string name="power_menu_users_title">Пользователи</string>
+    <string name="power_menu_logout_title">Выход</string>
+    <string name="power_menu_emergency_title">Экстренный вызов</string>
+    <string name="power_menu_devicecontrols_title">Управление устройствами</string>
+
     <!-- Advanced restart options -->
+    <string name="advanced_reboot_title">Расширенная перезагрузка</string>
+    <string name="advanced_reboot_summary">Добавлять в меню питания пункты перезагрузки в рекавери или загрузчик, когда устройство разблокировано</string>
+    <string name="advanced_reboot_secured_title">На экране блокировки</string>
+    <string name="advanced_reboot_secured_summary">Показывать пункты расширенной перезагрузки на защищённом экране блокировки</string>
+
     <!-- Text shown for the title of the restart systemui option -->
+    <string name="power_menu_restart_systemui_title">Перезапустить SystemUI</string>
+
     <!-- Hide applist -->
+    <string name="hide_applist_title">Скрытие списка приложений</string>
+    <string name="hide_applist_summary">Не позволять выбранным приложениям видеть другие приложения из списка установленных</string>
+    <string name="menu_show_overlay">Показать наложения</string>
+    <string name="menu_hide_overlay">Скрыть наложения</string>
+
     <!-- Buttons title -->
+    <string name="volume_category">Кнопки громкости</string>
+    <string name="volume_keys_title">Кнопки громкости</string>
+    <string name="powermenu_title">Меню питания</string>
+
+    <string name="volume_panel_on_left_title">Панель громкости слева</string>
+    <string name="volume_panel_on_left_summary">Отображать панель громкости в левой части экрана</string>
+
     <!-- Power menu on secure lockscreen -->
+    <string name="lockscreen_enable_power_menu_title">Меню питания</string>
+    <string name="lockscreen_enable_power_menu_cat">Меню питания</string>
+    <string name="lockscreen_enable_power_menu_summary">Разрешить доступ к меню питания на защищённом экране блокировки</string>
+
     <!-- Edge Light -->
+    <string name="notifications_edge_light_title">Подсветка краёв</string>
     <string name="notifications_edge_light_summary">Подсвечивать края экрана при получении уведомления</string>
+    <string name="notifications_edge_light_enable_ttile">Включить</string>
+
     <!-- Notifications/Edge light -->
     <string name="edge_light_summary">Подсвечивать края экрана при получении уведомления</string>
-    <!-- Cutout Progress -->
-    <!-- Charging Ring -->
-    <!-- Music Ring -->
-    <!-- Ambient display -->
-    <!-- Now Playing -->
-    <!-- Ripple Shape -->
-    <!-- Dynamic charging animation -->
-    <!-- Charging animation -->
-    <!-- Multi Audio Focus -->
-    <!-- Running services - Background processes tab -->
-    <!-- Miscellaneous/Spoofing -->
-    <!-- Miscellaneous/Play Integrity & TrickyStore -->
-    <!-- TrickyStore: security patch -->
-    <!-- TrickyStore: revocation status -->
-    <!-- TrickyStore: automatic keybox replacement -->
-    <!-- TrickyStore: untrusted root dialog -->
-    <!-- TrickyStore: invalid chain dialog -->
-    <!-- TrickyStore: expiring certificate dialog -->
-    <!-- TrickyStore app list -->
-    <!-- Generic actions & labels -->
-    <string name="action_set">Установить</string>
-    <!-- Notification row transparency -->
-    <!-- Status bar - Battery estimate -->
-    <!-- Rainbow Unicorn dashboard -->
-    <!-- Dynamic Bar -->
-    <!-- Dynamic Island -->
-    <!-- IME button space -->
-    <!-- Charging Animation -->
+    <string name="edge_light_color_mode_title">Цветовой режим</string>
+    <string name="edge_light_pulse_count_title">Количество импульсов</string>
+    <string name="edge_light_pulse_count_summary">Количество вспышек подсветки краёв</string>
+    <string name="edge_light_stroke_width_title">Толщина линий</string>
+    <string name="edge_light_stroke_width_summary">Задайте толщину полос подсветки краёв</string>
+    <string name="edge_light_style_title">Стиль отображения</string>
+    <string name="edge_light_style_default">По умолчанию (слева/справа)</string>
+    <string name="edge_light_style_frame">Рамка (со всех сторон)</string>
+    <string name="edge_light_animation_effect_title">Эффект анимации</string>
+    <string name="edge_light_animation_effect_none">Стандартный</string>
+    <string name="edge_light_animation_effect_breathing">Дыхание</string>
+    <string name="edge_light_animation_effect_wave">Волна</string>
+    <string name="edge_light_animation_effect_sparkle">Искры</string>
+    <string name="edge_light_animation_effect_chase">Бегущий огонь</string>
+    <string name="edge_light_animation_effect_comet">Комета</string>
+    <string name="accent_color">Цвет акцента (по умолчанию)</string>
+    <string name="notification_color">Цвет уведомления</string>
+    <string name="wallpaper_color">Цвет обоев</string>
+    <string name="rainbow_color">Радужный градиент</string>
+    <string name="custom_color">Свой цвет</string>
+    <string name="edge_light_spread_title">Ширина свечения</string>
+    <string name="edge_light_spread_summary">Насколько далеко внутрь экрана распространяется свечение</string>
+    <string name="edge_light_intensity_title">Интенсивность свечения</string>
+    <string name="edge_light_intensity_summary">Максимальная яркость эффекта свечения</string>
+
+    <string name="ios_style">Панель управления в стиле iOS</string>
+    <string name="ios_style_summary">Показывать ползунки яркости, громкости и плеер в стиле iOS в развёрнутой панели быстрых настроек</string>
+
+    <string name="qs_samsung_style_title">Центр управления в стиле Samsung One UI</string>
+    <string name="qs_samsung_style_summary">Плавающая панель управления с двойными ползунками и карточками в стиле One UI 9</string>
+    <string name="qs_media_wave_progress_title">Волнообразный прогресс медиа</string>
+    <string name="qs_media_wave_progress_summary">Показывать плавную волну в стиле One UI 9 в медиаплеере на экране блокировки и в шторке уведомлений</string>
+    <string name="beta_feature_title">Бета-функция</string>
+    <string name="beta_feature_desc">Эта функция находится в активной разработке и может содержать ошибки отображения или производительности.</string>
 </resources>

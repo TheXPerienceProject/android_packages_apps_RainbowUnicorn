@@ -40,6 +40,15 @@ limitations under the License.
         settings:layout="@layout/rainbow_dashboard_preference"
         android:icon="@drawable/ic_oneui_design" />
 
+    <!-- System Font Styles -->
+    <Preference
+        android:key="font_styles"
+        android:title="@string/font_styles_title"
+        android:summary="@string/font_styles_summary"
+        android:fragment="mx.xperience.unicorn.fragments.FontPickerSettings"
+        settings:layout="@layout/rainbow_dashboard_preference"
+        android:icon="@drawable/ic_font_styles" />
+
     <!-- Lockscreen -->
     <Preference
         android:key="lockscreen"

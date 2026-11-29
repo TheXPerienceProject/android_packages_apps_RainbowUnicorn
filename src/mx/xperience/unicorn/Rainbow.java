@@ -35,6 +35,7 @@ import com.android.settings.R;
 
 import com.android.settings.SettingsPreferenceFragment;
 import com.android.settings.widget.HighlightablePreferenceGroupAdapter;
+import mx.xperience.unicorn.fragments.FontPickerSettings;
 
 public class Rainbow extends SettingsPreferenceFragment {
 
@@ -56,6 +57,25 @@ public class Rainbow extends SettingsPreferenceFragment {
                 startActivity(intent);
                 return true;
             });
+        }
+    }
+
+    @Override
+    public void onResume() {
+        super.onResume();
+        updateFontSummary();
+    }
+
+    private void updateFontSummary() {
+        Preference fontPref = findPreference("font_styles");
+        if (fontPref == null || getContext() == null) {
+            return;
+        }
+        String activeLabel = FontPickerSettings.getActiveFontLabel(getContext());
+        if (activeLabel != null && !activeLabel.isEmpty()) {
+            fontPref.setSummary(activeLabel);
+        } else {
+            fontPref.setSummary(R.string.font_styles_summary);
         }
     }
 
@@ -98,6 +118,7 @@ public class Rainbow extends SettingsPreferenceFragment {
         switch (preference.getKey()) {
             case "statusbar_category":
             case "oneui_design_category":
+            case "font_styles":
             case "lockscreen":
             case "misc_category":
             case "spoofing":

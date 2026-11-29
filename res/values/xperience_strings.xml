@@ -312,6 +312,12 @@
     <string name="font_preview_text">The quick brown\nfox jumps over the\nlazy dog\n\nABCDEFGHIJKLM\nNOPQRSTUVWXYZ\nabcdefghijkl\nmnopqrstuvwxyz\n1234567890</string>
     <string name="apply_button_text">Apply</string>
     <string name="font_picker_select_font">Select font</string>
+    <string name="font_default_title">System Default</string>
+    <string name="font_active_badge">Active</string>
+    <string name="font_preview_sample_line">Aa Bb Cc · The quick brown fox 123456</string>
+    <string name="font_search_hint">Search fonts</string>
+    <string name="font_apply_success">Font applied: %1$s</string>
+    <string name="font_apply_failed">Failed to apply font. Try again or reboot.</string>
     <!-- Lockscreen Clock Highlight Guide --> 
     <string name="ls_clock_face_highlight_text">Swipe left or right to preview clock styles</string>
     <!-- Lockscreen Clock Revamp -->

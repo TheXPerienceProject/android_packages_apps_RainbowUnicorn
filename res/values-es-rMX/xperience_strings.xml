@@ -84,6 +84,9 @@
     <string name="screen_off_animation_title">Animación al apagar pantalla</string>
     <string name="screen_off_animation_default">Predeterminado</string>
     <string name="screen_off_animation_scale">Escalado</string>
+    <string name="screen_off_animation_iris">Iris</string>
+    <string name="screen_off_animation_desaturate">Desaturar</string>
+    <string name="screen_off_animation_shutter">Obturador</string>
     <!-- Status bar max notification -->
     <!-- Notification count -->
     <string name="statusbar_notif_count_title">Mostrar contador de notificaciones</string>
@@ -137,8 +140,8 @@
     <!-- PIF -->
     <string name="pif_title">Play Integrity</string>
     <string name="pif_summary">Gestionar los datos de Play Integrity del dispositivo para Google Play Services</string>
-    <string name="pif_data_title">Seleccionar PIF JSON para suplantar</string>
-    <string name="pif_data_summary">Seleccione el JSON PIF utilizado para la suplantación de identidad de prop para los servicios móviles de Google y Play Store. Haga clic en el botón Eliminar para restablecer los datos PIF props y utilizar los props PIF dinámicos, que se utilizan de forma predeterminada.</string>
+    <string name="pif_data_title">Cargar datos PIF</string>
+    <string name="pif_data_summary">Seleccione un archivo PIF JSON a cargar</string>
     <string name="pif_data_delete_title">Borrar datos PIF</string>
     <string name="pif_data_delete_summary">Eliminar datos PIF cargados actualmente</string>
     <string name="pif_data_loaded">Datos PIF cargados correctamente</string>
@@ -271,6 +274,12 @@
     <string name="font_preview_text">El rápido zorro marrón\nsalta sobre el\nperro perezoso\n\nABCDEFGHIJKLM\nNOPQRSTUVWXYZ\nabcdefghijkln\nmnopqrstuvwxyz\n1234567890</string>
     <string name="apply_button_text">Aplicar</string>
     <string name="font_picker_select_font">Elegir fuente</string>
+    <string name="font_default_title">Predeterminada del sistema</string>
+    <string name="font_active_badge">Activo</string>
+    <string name="font_preview_sample_line">Aa Bb Cc · El veloz murciélago 123456</string>
+    <string name="font_search_hint">Buscar fuentes</string>
+    <string name="font_apply_success">Fuente aplicada: %1$s</string>
+    <string name="font_apply_failed">No se pudo aplicar la fuente. Intenta de nuevo o reinicia.</string>
     <!-- Lockscreen Clock Highlight Guide -->
     <string name="ls_clock_face_highlight_text">Desliza hacia la izquierda o derecha para previsualizar los estilos de reloj</string>
     <!-- Lockscreen Clock Revamp -->
@@ -532,6 +541,12 @@
     <string name="edge_light_intensity_summary">Brillo máximo del efecto de resplandor</string>
     <string name="ios_style">Panel de control al estilo de iOS</string>
     <string name="ios_style_summary">Mostrar controles deslizantes de brillo y volumen al estilo de iOS, así como el reproductor de música, en el menú de ajustes rápidos ampliado</string>
+    <string name="qs_samsung_style_title">Panel de control estilo Samsung</string>
+    <string name="qs_samsung_style_summary">Mostrar panel de control flotante estilo One UI con controles deslizantes dobles y tarjetas inspirado en One UI 9</string>
+    <string name="qs_media_wave_progress_title">Barra de progreso de onda multimedia</string>
+    <string name="qs_media_wave_progress_summary">Mostrar onda fluida inspirada en One UI 9 en los reproductores de la pantalla de bloqueo y panel de notificaciones</string>
+    <string name="beta_feature_title">Función Beta</string>
+    <string name="beta_feature_desc">Esta función está en desarrollo. Puede contener errores visuales o de rendimiento.</string>
     <!-- Cutout Progress -->
     <string name="cutout_progress_title">Anillo de progreso en cámara (Cutout)</string>
     <string name="cutout_progress_summary">Mostrar anillo de progreso en la cámara</string>
@@ -692,6 +707,12 @@
     <string name="spoofing_snap_title">SnapChat</string>
     <string name="spoofing_snap_summary">Suplanta el dispositivo como Pixel XL en la aplicación Snapchat para solucionar posibles problemas con el chat</string>
     <string name="spoofing_applying_changes">Aplicando cambios de simulación\u2026</string>
+    <string name="spoofing_reset_defaults_title">Restablecer valores predeterminados</string>
+    <string name="spoofing_reset_defaults_summary">Restaura Play Integrity, lista de aplicaciones objetivo, nivel de parche y GameProps a los valores predeterminados. Se conserva tu keybox</string>
+    <string name="spoofing_reset_defaults_dialog_title">¿Restablecer ajustes de suplantación?</string>
+    <string name="spoofing_reset_defaults_dialog_message">Esto borra la configuración de Play Integrity, el parche de seguridad personalizado y la configuración de GameProps, y restaura la lista predeterminada de TrickyStore. Tu keybox se conserva. Play Integrity y el nivel de parche se volverán a obtener poco después. Los interruptores de activación no cambian.</string>
+    <string name="spoofing_reset_defaults_confirm">Restablecer</string>
+    <string name="spoofing_reset_defaults_done">Ajustes de suplantación restablecidos</string>
     <string name="tensor_spoof_title">Características de Tensor</string>
     <string name="tensor_spoof_summary">Permitir a las aplicaciones seleccionadas acceder a las funciones de IA exclusivas de Pixel Tensor</string>
     <string name="tensor_spoof_enable">Simulación de Tensor</string>
@@ -758,16 +779,33 @@
     <string name="pif_config_details">Detalles de configuración</string>
     <string name="pif_failed">Fallo: %s</string>
     <string name="pif_select_device">Seleccionar dispositivo</string>
+    <string name="pif_recommended_suffix">Recomendado</string>
+    <string name="pif_device_suggested">%1$s (Sugerido)</string>
     <string name="pif_generating">Generando configuración\u2026</string>
     <string name="pif_footer_title">Superando integridad BASIC</string>
     <string name="pif_footer_body">1. Toca \"Obtener huella de compilación Pixel Beta\" y selecciona un dispositivo de la lista.\n2. Si no se encuentran dispositivos, importa una configuración PIF funcional desde una fuente confiable. Los archivos de configuración no se incluyen.\n3. Vuelve a verificar tu estado de Play Integrity.\n\nSiempre elimina la configuración activa antes de cargar una nueva. Cargar una configuración PIF caducada hará que la integridad fuerte de TrickyStore falle, incluso con un Keybox válido.</string>
-    <string name="pif_select_channel">Seleccionar canal</string>
-    <string name="pif_channel_latest_release">Última actualización estable</string>
-    <string name="pif_channel_canary_release">Versión experimental (Canary)</string>
     <string name="pif_invalid_fingerprint">Formato de huella inválido</string>
     <string name="pif_no_devices_found">No se encontraron dispositivos</string>
-    <string name="pif_no_api_key">Error al extraer la API key de Flash Tool</string>
     <string name="pif_master_switch_title">Activar Play Integrity Fix</string>
+    <string name="pif_advanced_settings">Suplantación avanzada</string>
+    <string name="pif_spoof_vending_finger_title">Suplantar huella en Play Store</string>
+    <string name="pif_spoof_vending_finger_summary">Controla qué FINGERPRINT se presenta al proceso de Play Store</string>
+    <string name="pif_spoof_vending_sdk_title">Suplantar SDK en Play Store</string>
+    <string name="pif_spoof_vending_sdk_summary">Presenta el SDK 32 a Play Store para forzar la ruta de veredicto anterior a A13 (&lt;A13). Nunca supera el SDK real. Puede afectar el funcionamiento de Play Store; déjalo desactivado salvo que estés haciendo pruebas</string>
+    <string name="pif_vending_finger_custom_summary">Huella personalizada: %1$s</string>
+    <string name="pif_spoof_build_title">Suplantar campos de compilación</string>
+    <string name="pif_spoof_build_summary">Presenta los campos Build de la huella (modelo, dispositivo, fingerprint, etc.) a DroidGuard</string>
+    <string name="pif_spoof_props_title">Suplantar propiedades del sistema</string>
+    <string name="pif_spoof_props_summary">Presenta el ID de compilación, parche de seguridad, nivel de API e identidad de producto de la huella a DroidGuard</string>
+    <string name="pif_spoof_provider_title">Suplantar proveedor de keystore</string>
+    <string name="pif_spoof_provider_summary">Hace que falle la solicitud de cadena de certificados de DroidGuard. Esto omite la atestación por keybox, así que mantenlo desactivado cuando uses un keybox</string>
+    <string name="pif_spoof_signature_title">Suplantar firma de la ROM</string>
+    <string name="pif_spoof_signature_summary">Experimental. Evita el bloqueo de DroidGuard por ROM firmada con test-keys</string>
+    <string name="pif_reset_advanced_title">Restablecer suplantación avanzada</string>
+    <string name="pif_reset_advanced_summary">Restaura el valor predeterminado de todos los interruptores anteriores. Se conserva la huella digital</string>
+    <string name="pif_reset_advanced_message">¿Restablecer todas las opciones avanzadas de suplantación a sus valores predeterminados? La huella actual se conservará.</string>
+    <string name="pif_vending_finger_disabled">Desactivado (predeterminado)</string>
+    <string name="pif_vending_finger_same">Igual que la huella de DroidGuard</string>
     <string name="tricky_store_title">TrickyStore</string>
     <string name="tricky_store_summary">Gestionar Keybox y aplicaciones objetivo para atestación de integridad strong</string>
     <string name="ts_master_switch_title">Activar simulación de TrickyStore</string>
@@ -776,6 +814,7 @@
     <string name="ts_no_keybox">No hay keybox instalado</string>
     <string name="ts_keybox_installed">Keybox instalado</string>
     <string name="ts_keybox_imported">Keybox importado correctamente</string>
+    <string name="ts_wipe_playstore_message">Play Store guarda en caché los veredictos de integridad. ¿Borrar sus datos ahora para que el nuevo keybox surta efecto de inmediato? Esto cerrará tu sesión y borrará su caché local y cola de descargas.</string>
     <string name="ts_delete_keybox">Eliminar Keybox</string>
     <string name="ts_delete_keybox_summary">Eliminar el archivo keybox</string>
     <string name="ts_delete_keybox_title">¿Eliminar keybox?</string>
@@ -789,10 +828,12 @@
     <string name="ts_import_target_list_summary">Importar target.txt desde un archivo</string>
     <string name="ts_invalid_patch_date">Formato de fecha inválido. Usa AAAA-MM-DD</string>
     <string name="ts_target_list_imported">Lista de objetivos importada</string>
+    <string name="ts_target_list_invalid">Lista de aplicaciones objetivo rechazada cerca de: %s</string>
     <string name="ts_targets_saved">Lista de objetivos guardada</string>
     <string name="ts_failed">Fallo: %s</string>
     <string name="ts_footer_title">Superando integridad STRONG</string>
     <string name="ts_footer_body">1. Obtén un keybox XML válido desde una fuente confiable. Los keyboxes no se proporcionan; debes buscar uno por tu cuenta.\n2. Toca “Importar keybox” y carga el archivo.\n3. Abre “Gestionar aplicaciones objetivo” y selecciona Google Play Services y Google Play Store.\n4. Establece el modo objetivo en “Leaf” si tu dispositivo tiene un TEE funcional; de lo contrario, déjalo en Auto.\n5. Vuelve a comprobar el estado de Play Integrity.\n\nElimina siempre el keybox existente antes de importar uno nuevo. Si Google revoca un keybox, es posible que aún permita superar la integridad del dispositivo, aunque la integridad fuerte(STRONG) fallará.</string>
+    <string name="ts_patch_stale_warning">La fecha del parche de seguridad %1$s tiene más de 12 meses</string>
     <string name="ts_security_patch">Fecha del parche de seguridad</string>
     <string name="ts_no_patch">No configurado (usando configuración predeterminada del dispositivo)</string>
     <string name="ts_select_target_apps">Seleccionar aplicaciones</string>
@@ -809,6 +850,7 @@
     <string name="ts_verification_auto_count">%1$d automático</string>
     <string name="ts_verification_cert_count">%1$d certificado</string>
     <string name="ts_verification_leaf_count">%1$d leaf</string>
+    <string name="ts_verification_skip_count">%1$d omitidas</string>
     <string name="ts_revocation_status">Estado de revocación</string>
     <string name="ts_revocation_checking">Comprobando estado de revocación…</string>
     <string name="ts_revocation_no_keybox">No hay keybox instalado</string>
@@ -833,8 +875,6 @@
     <string name="ts_fetch_keybox_auto_replaced">Keybox reemplazado automáticamente por uno válido</string>
     <string name="ts_fetch_keybox_soft_banned_refetch">Keybox con restricción temporal, conservándolo e intentando obtener uno mejor…</string>
     <string name="ts_fetch_keybox_no_valid_found">Aún no hay un Keybox válido disponible, se reintentará mañana</string>
-    <!-- TrickyStore: security patch -->
-    <string name="ts_patch_stale_warning">La fecha del parche de seguridad %1$s tiene más de 12 meses</string>
     <!-- TrickyStore: revocation status -->
     <string name="ts_revocation_expiring_soon">El certificado Keybox caducará pronto</string>
     <string name="ts_revocation_chain_invalid">La cadena de certificado Keybox no es válida</string>
@@ -853,6 +893,42 @@
     <string name="ts_expiry_unknown">fecha desconocida</string>
     <string name="ts_expiring_soon_title">Keybox caduca pronto</string>
     <string name="ts_expiring_soon_message">El certificado actual del keybox expira en %1$s. ¿Desea mantenerlo o reemplazarlo?</string>
+    <!-- Device RKP (Duck) keybox generation in TrickyStore -->
+    <string name="ts_rkp_title">RKP del dispositivo · Duck</string>
+    <string name="ts_rkp_enabled">Usar RKP del dispositivo</string>
+    <string name="ts_rkp_enabled_summary">Genera un keybox automáticamente y lo renueva antes de vencer. Importar un keybox desactiva esta opción.</string>
+    <string name="ts_rkp_provision">Generar keybox</string>
+    <string name="ts_rkp_provision_summary">Solicita un reemplazo ahora o reintenta el aprovisionamiento automático en pausa. Requiere firmware Qualcomm compatible.</string>
+    <string name="ts_rkp_status">Estado de aprovisionamiento</string>
+    <string name="ts_rkp_owner_only">Administra RKP del dispositivo desde el perfil del propietario del dispositivo</string>
+    <string name="ts_rkp_unavailable">RKP del dispositivo no está disponible</string>
+    <string name="ts_rkp_imported">Desactivado mientras haya un keybox importado instalado</string>
+    <string name="ts_rkp_disabled">Desactivado. Activa RKP del dispositivo para generar y renovar un keybox automáticamente.</string>
+    <string name="ts_rkp_idle">Generación automática programada</string>
+    <string name="ts_rkp_fetching">Obteniendo desafío de aprovisionamiento…</string>
+    <string name="ts_rkp_hardware">Esperando al servicio de aprovisionamiento del dispositivo…</string>
+    <string name="ts_rkp_signing">Solicitando certificados a Google…</string>
+    <string name="ts_rkp_validating">Validando y guardando el keybox…</string>
+    <string name="ts_rkp_ready">Keybox generado activo. Expira el %1$s. Renovación automática programada para el %2$s.</string>
+    <string name="ts_rkp_active_subtitle">Keybox RKP del dispositivo activo</string>
+    <string name="ts_rkp_fetch_disabled">Desactivado mientras RKP del dispositivo está activo. Desactívalo para usar el keybox en línea.</string>
+    <string name="ts_rkp_expired">El keybox generado expiró. Se reemplazará automáticamente cuando haya conexión disponible.</string>
+    <string name="ts_rkp_hal_rejected">El firmware rechazó la solicitud (código %1$d). Ningún método de aprovisionamiento compatible tuvo éxito.</string>
+    <string name="ts_rkp_http_error">El servidor de aprovisionamiento rechazó la solicitud (HTTP %1$d)</string>
+    <string name="ts_rkp_unsupported">El dispositivo no expone una interfaz de aprovisionamiento compatible</string>
+    <string name="ts_rkp_network_error">No se pudo conectar al servidor de aprovisionamiento. Verifica tu conexión.</string>
+    <string name="ts_rkp_submission_unknown">Se perdió la respuesta del servidor. Es posible que la solicitud se haya procesado; no se realizó reintento automático.</string>
+    <string name="ts_rkp_invalid_chain">Falló la validación de los certificados del keybox. Se conservó el keybox existente.</string>
+    <string name="ts_rkp_timeout">Se agotó el tiempo de aprovisionamiento. Si el servicio del dispositivo sigue ocupado, reinicia el equipo antes de reintentar.</string>
+    <string name="ts_rkp_canceled">Solicitud cancelada porque cambió la configuración del keybox</string>
+    <string name="ts_rkp_save_failed">No se pudo guardar el keybox generado</string>
+    <string name="ts_rkp_action_failed">No se pudo completar la operación del keybox</string>
+    <string name="ts_rkp_waiting_network">Esperando conexión a internet para generar o renovar el keybox</string>
+    <string name="ts_rkp_auto_paused">%1$s El aprovisionamiento automático está en pausa. Usa Generar keybox para reintentar.</string>
+    <string name="ts_rkp_auto_retry">%1$s Próximo intento automático: %2$s.</string>
+    <string name="ts_rkp_native_unavailable">El asistente nativo de aprovisionamiento no está disponible o es incompatible con este firmware</string>
+    <string name="ts_rkp_native_transport">El servicio nativo de aprovisionamiento se detuvo inesperadamente. El aprovisionamiento automático está en pausa.</string>
+    <string name="ts_rkp_invalid_response">El dispositivo devolvió una respuesta de aprovisionamiento no válida. Se conservó el keybox existente.</string>
     <!-- TrickyStore app list -->
     <string name="action_add_installed">Añadir aplicaciones instaladas</string>
     <plurals name="ts_added_installed_count">
@@ -892,6 +968,7 @@
     <string name="common_clear_search">Limpiar búsqueda</string>
     <string name="common_system_badge">SIS</string>
     <!-- Notification row transparency -->
+    <string name="notification_row_transparency_summary">Fondo translúcido para notificaciones en Ajustes rápidos</string>
     <!-- Status bar - Battery estimate -->
     <string name="status_bar_battery_estimate_title">Tiempo restante de batería</string>
     <string name="status_bar_battery_estimate_summary">Mostrar el tiempo estimado hasta que la batería esté vacía en los ajustes rápidos</string>
@@ -1025,96 +1102,7 @@
     <string name="charging_animation_show_on_lockscreen_summary">Reproducir animación al conectarlo en la pantalla de bloqueo</string>
     <string name="charging_animation_show_on_aod_title">Mostrar en pantalla ambiental (AOD)</string>
     <string name="charging_animation_show_on_aod_summary">Reproducir la animación al conectarlo mientras la pantalla está en modo ambiental o siempre encendida</string>
-
-    <!-- Completed translations -->
-    <string name="screen_off_animation_iris">Iris</string>
-    <string name="screen_off_animation_desaturate">Desaturar</string>
-    <string name="screen_off_animation_shutter">Obturador</string>
-    <string name="font_default_title">Predeterminada del sistema</string>
-    <string name="font_active_badge">Activa</string>
-    <string name="font_preview_sample_line">Aa Bb Cc · El veloz murciélago 123456</string>
-    <string name="font_search_hint">Buscar fuentes</string>
-    <string name="font_apply_success">Fuente aplicada: %1$s</string>
-    <string name="font_apply_failed">No se pudo aplicar la fuente. Intenta de nuevo o reinicia.</string>
-    <string name="qs_samsung_style_title">Panel de control estilo Samsung</string>
-    <string name="qs_samsung_style_summary">Mostrar panel de control flotante estilo One UI con controles deslizantes dobles y tarjetas inspirado en One UI 9</string>
-    <string name="qs_media_wave_progress_title">Barra de progreso de onda multimedia</string>
-    <string name="qs_media_wave_progress_summary">Mostrar onda fluida inspirada en One UI 9 en los reproductores de la pantalla de bloqueo y panel de notificaciones</string>
-    <string name="beta_feature_title">Función Beta</string>
-    <string name="beta_feature_desc">Esta función está en desarrollo. Puede contener errores visuales o de rendimiento.</string>
-    <string name="spoofing_reset_defaults_title">Restablecer valores predeterminados</string>
-    <string name="spoofing_reset_defaults_summary">Restaura Play Integrity, lista de aplicaciones objetivo, nivel de parche y GameProps a los valores predeterminados. Se conserva tu keybox</string>
-    <string name="spoofing_reset_defaults_dialog_title">¿Restablecer ajustes de suplantación?</string>
-    <string name="spoofing_reset_defaults_dialog_message">Esto borra la configuración de Play Integrity, el parche de seguridad personalizado y la configuración de GameProps, y restaura la lista predeterminada de TrickyStore. Tu keybox se conserva. Play Integrity y el nivel de parche se volverán a obtener poco después. Los interruptores de activación no cambian.</string>
-    <string name="spoofing_reset_defaults_confirm">Restablecer</string>
-    <string name="spoofing_reset_defaults_done">Ajustes de suplantación restablecidos</string>
-    <string name="pif_recommended_suffix">Recomendado</string>
-    <string name="pif_device_suggested">%1$s (Sugerido)</string>
-    <string name="pif_advanced_settings">Suplantación avanzada</string>
-    <string name="pif_spoof_vending_finger_title">Suplantar huella en Play Store</string>
-    <string name="pif_spoof_vending_finger_summary">Controla qué FINGERPRINT se presenta al proceso de Play Store</string>
-    <string name="pif_spoof_vending_sdk_title">Suplantar SDK en Play Store</string>
-    <string name="pif_spoof_vending_sdk_summary">Presenta el SDK 32 a Play Store para forzar la ruta de veredicto anterior a A13 (&lt;A13). Nunca supera el SDK real. Puede afectar el funcionamiento de Play Store; déjalo desactivado salvo que estés haciendo pruebas</string>
-    <string name="pif_vending_finger_custom_summary">Huella personalizada: %1$s</string>
-    <string name="pif_spoof_build_title">Suplantar campos de compilación</string>
-    <string name="pif_spoof_build_summary">Presenta los campos Build de la huella (modelo, dispositivo, fingerprint, etc.) a DroidGuard</string>
-    <string name="pif_spoof_props_title">Suplantar propiedades del sistema</string>
-    <string name="pif_spoof_props_summary">Presenta el ID de compilación, parche de seguridad, nivel de API e identidad de producto de la huella a DroidGuard</string>
-    <string name="pif_spoof_provider_title">Suplantar proveedor de keystore</string>
-    <string name="pif_spoof_provider_summary">Hace que falle la solicitud de cadena de certificados de DroidGuard. Esto omite la atestación por keybox, así que mantenlo desactivado cuando uses un keybox</string>
-    <string name="pif_spoof_signature_title">Suplantar firma de la ROM</string>
-    <string name="pif_spoof_signature_summary">Experimental. Evita el bloqueo de DroidGuard por ROM firmada con test-keys</string>
-    <string name="pif_reset_advanced_title">Restablecer suplantación avanzada</string>
-    <string name="pif_reset_advanced_summary">Restaura el valor predeterminado de todos los interruptores anteriores. Se conserva la huella digital</string>
-    <string name="pif_reset_advanced_message">¿Restablecer todas las opciones avanzadas de suplantación a sus valores predeterminados? La huella actual se conservará.</string>
-    <string name="pif_vending_finger_disabled">Desactivado (predeterminado)</string>
-    <string name="pif_vending_finger_same">Igual que la huella de DroidGuard</string>
-    <string name="ts_wipe_playstore_message">Play Store guarda en caché los veredictos de integridad. ¿Borrar sus datos ahora para que el nuevo keybox surta efecto de inmediato? Esto cerrará tu sesión y borrará su caché local y cola de descargas.</string>
-    <string name="ts_target_list_invalid">Lista de aplicaciones objetivo rechazada cerca de: %s</string>
-    <string name="ts_verification_skip_count">%1$d omitidas</string>
-    <string name="ts_rkp_title">RKP del dispositivo · Duck</string>
-    <string name="ts_rkp_enabled">Usar RKP del dispositivo</string>
-    <string name="ts_rkp_enabled_summary">Genera un keybox automáticamente y lo renueva antes de vencer. Importar un keybox desactiva esta opción.</string>
-    <string name="ts_rkp_provision">Generar keybox</string>
-    <string name="ts_rkp_provision_summary">Solicita un reemplazo ahora o reintenta el aprovisionamiento automático en pausa. Requiere firmware Qualcomm compatible.</string>
-    <string name="ts_rkp_status">Estado de aprovisionamiento</string>
-    <string name="ts_rkp_owner_only">Administra RKP del dispositivo desde el perfil del propietario del dispositivo</string>
-    <string name="ts_rkp_unavailable">RKP del dispositivo no está disponible</string>
-    <string name="ts_rkp_imported">Desactivado mientras haya un keybox importado instalado</string>
-    <string name="ts_rkp_disabled">Desactivado. Activa RKP del dispositivo para generar y renovar un keybox automáticamente.</string>
-    <string name="ts_rkp_idle">Generación automática programada</string>
-    <string name="ts_rkp_fetching">Obteniendo desafío de aprovisionamiento…</string>
-    <string name="ts_rkp_hardware">Esperando al servicio de aprovisionamiento del dispositivo…</string>
-    <string name="ts_rkp_signing">Solicitando certificados a Google…</string>
-    <string name="ts_rkp_validating">Validando y guardando el keybox…</string>
-    <string name="ts_rkp_ready">Keybox generado activo. Expira el %1$s. Renovación automática programada para el %2$s.</string>
-    <string name="ts_rkp_active_subtitle">Keybox RKP del dispositivo activo</string>
-    <string name="ts_rkp_fetch_disabled">Desactivado mientras RKP del dispositivo está activo. Desactívalo para usar el keybox en línea.</string>
-    <string name="ts_rkp_expired">El keybox generado expiró. Se reemplazará automáticamente cuando haya conexión disponible.</string>
-    <string name="ts_rkp_hal_rejected">El firmware rechazó la solicitud (código %1$d). Ningún método de aprovisionamiento compatible tuvo éxito.</string>
-    <string name="ts_rkp_http_error">El servidor de aprovisionamiento rechazó la solicitud (HTTP %1$d)</string>
-    <string name="ts_rkp_unsupported">El dispositivo no expone una interfaz de aprovisionamiento compatible</string>
-    <string name="ts_rkp_network_error">No se pudo conectar al servidor de aprovisionamiento. Verifica tu conexión.</string>
-    <string name="ts_rkp_submission_unknown">Se perdió la respuesta del servidor. Es posible que la solicitud se haya procesado; no se realizó reintento automático.</string>
-    <string name="ts_rkp_invalid_chain">Falló la validación de los certificados del keybox. Se conservó el keybox existente.</string>
-    <string name="ts_rkp_timeout">Se agotó el tiempo de aprovisionamiento. Si el servicio del dispositivo sigue ocupado, reinicia el equipo antes de reintentar.</string>
-    <string name="ts_rkp_canceled">Solicitud cancelada porque cambió la configuración del keybox</string>
-    <string name="ts_rkp_save_failed">No se pudo guardar el keybox generado</string>
-    <string name="ts_rkp_action_failed">No se pudo completar la operación del keybox</string>
-    <string name="ts_rkp_waiting_network">Esperando conexión a internet para generar o renovar el keybox</string>
-    <string name="ts_rkp_auto_paused">%1$s El aprovisionamiento automático está en pausa. Usa Generar keybox para reintentar.</string>
-    <string name="ts_rkp_auto_retry">%1$s Próximo intento automático: %2$s.</string>
-    <string name="ts_rkp_native_unavailable">El asistente nativo de aprovisionamiento no está disponible o es incompatible con este firmware</string>
-    <string name="ts_rkp_native_transport">El servicio nativo de aprovisionamiento se detuvo inesperadamente. El aprovisionamiento automático está en pausa.</string>
-    <string name="ts_rkp_invalid_response">El dispositivo devolvió una respuesta de aprovisionamiento no válida. Se conservó el keybox existente.</string>
-    <string name="notifications">Notificaciones</string>
-    <string name="notification_row_transparency_title">Notificaciones translúcidas</string>
-    <string name="notification_row_transparency_summary">Aplicar fondo translúcido a las notificaciones en el panel rápido</string>
-    <string name="notification_row_transparency_lockscreen_title">Notificaciones translúcidas en bloqueo</string>
-    <string name="notification_row_transparency_lockscreen_summary">Aplicar fondo translúcido a las notificaciones en la pantalla de bloqueo</string>
-    <string name="rainbow_title">Rainbow Unicorn</string>
-    <string name="dynamic_bar_event_notification">Notificaciones</string>
-    <string name="charging_animation_style_xperience">XPerience</string>
+    <!-- One UI 9 Design & Physics -->
     <string name="oneui_design_title">Diseño y físicas One UI 9</string>
     <string name="oneui_design_dashboard_summary">Popups elásticos, diálogos, seekbars, switches y efecto recoil</string>
     <string name="oneui_design_master_title">Activar diseño One UI 9</string>
@@ -1127,6 +1115,7 @@
     <string name="oneui_design_seekbar_summary">Pistas expansibles, thumbs fluidos, barras de progreso y volumen estilo píldora</string>
     <string name="oneui_design_switches_title">Interruptores (Switches) One UI 9</string>
     <string name="oneui_design_switches_summary">Interruptores estilo píldora con animación suave cúbica</string>
+    <!-- Liquid Glass Lockscreen Clock -->
     <string name="liquid_glass_clock_category_title">Reloj Liquid Glass</string>
     <string name="liquid_glass_clock_height_title">Altura de dígitos</string>
     <string name="liquid_glass_clock_height_summary">Ajusta el estiramiento vertical del reloj Liquid Glass</string>
@@ -1139,6 +1128,7 @@
     <string name="liquid_glass_shortcuts_title">Botones inferiores Liquid Glass</string>
     <string name="liquid_glass_shortcuts_summary">Estilizar los atajos inferiores con anillos de cristal translúcido</string>
     <string name="liquid_glass_clock_required_summary">Disponible mientras el reloj Liquid Glass esté activo</string>
+    <!-- Depth Wallpaper (Global) -->
     <string name="dw_wallpaper_enabled_global_summary">Superpone el sujeto del fondo frente a cualquier reloj en pantalla de bloqueo</string>
     <string name="dw_mode_title">Origen del sujeto</string>
     <string name="dw_mode_auto">Automático (fondo de bloqueo actual)</string>

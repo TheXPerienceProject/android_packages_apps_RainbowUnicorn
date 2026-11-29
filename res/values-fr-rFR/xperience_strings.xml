@@ -14,861 +14,126 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- App Title -->
     <!-- Categories -->
-    <string name="button_title">Boutons</string>
-    <string name="misc_title">Divers</string>
-    <string name="misc_summary">Usurpation, animations</string>
-    <string name="statusbar_title">Barre d\'état / Paramètres rapides</string>
-    <string name="statusbar_summary">Horloge, opérateur, icônes d\'état</string>
-
     <!-- General strings -->
-    <string name="ok">OK</string>
-    <string name="reset">Réinitialiser</string>
-    <string name="cancel">Annuler</string>
-    <string name="save">Enregistrer</string>
-    <string name="default_string">Par défaut</string>
-    <string name="disabled">Désactivé</string>
-
     <!-- Units -->
-    <string name="unit_seconds">secondes</string>
-    <string name="unit_milliseconds">millisecondes</string>
-
     <!-- Custom seekbar -->
-    <string name="custom_seekbar_value">Valeur : <xliff:g id="v">%s</xliff:g></string>
-    <string name="custom_seekbar_default_value">Par défaut</string>
-    <string name="custom_seekbar_default_value_to_set">Valeur par défaut : <xliff:g id="v">%s</xliff:g>\nAppui long pour définir</string>
-    <string name="custom_seekbar_default_value_is_set">Valeur par défaut définie</string>
-
     <!-- Statusbar Items -->
-    <string name="sb_icons">Icônes de la barre d\'état</string>
-    <string name="statusbar_items_category">Éléments de la barre d\'état</string>
-
     <!-- Status bar - icons -->
-    <string name="status_bar_icons_title">Icônes de la barre d\'état</string>
-
     <!-- 4G icon -->
-    <string name="show_fourg_icon_title">Icône 4G</string>
-    <string name="show_fourg_icon_summary">Afficher l\'icône 4G à la place de LTE dans l\'indicateur de signal</string>
-
     <!-- Battery customizations -->
-    <string name="battery_settings_title">Paramètres de la batterie</string>
-    <string name="battery_settings_summary">Contrôler le comportement et le style de l\'icône de batterie dans la barre d\'état</string>
-    <string name="battery_options">Batterie</string>
-    <string name="battery_style_title">Style de batterie</string>
-    <string name="battery_style_port">Portrait</string>
-    <string name="battery_style_circle">Cercle</string>
-    <string name="battery_style_landscape">Paysage</string>
-    <string name="battery_style_landscape_reversed">Paysage (inversé)</string>
-    <string name="battery_style_text">Texte</string>
-    <string name="battery_percent_title">Afficher le pourcentage</string>
-    <string name="battery_percent_summary">Toujours afficher le pourcentage de batterie avec l\'icône</string>
-    <string name="battery_percent_inside_title">Afficher le pourcentage à l\'intérieur</string>
-    <string name="battery_percent_inside_summary">Afficher le pourcentage à l\'intérieur de l\'icône</string>
-    <string name="show_battery_percent_charging_title">Afficher le pourcentage en charge</string>
-    <string name="show_battery_percent_charging_summary">Forcer l\'affichage du pourcentage à côté de l\'icône pendant la charge</string>
-
     <!-- Status bar - Battery -->
-    <string name="status_bar_battery_title">Indicateur de batterie</string>
-    <string name="status_bar_battery_style_title">Style d\'état de la batterie</string>
-    <string name="status_bar_battery_style_icon_landscape">Icône paysage</string>
-    <string name="status_bar_battery_style_circle">Cercle</string>
-    <string name="status_bar_battery_style_dotted_circle">Cercle en pointillés</string>
-    <string name="status_bar_battery_style_text">Texte</string>
-    <string name="status_bar_battery_style_capsule">Capsule</string>
     <string name="status_bar_battery_style_pill">Pilule</string>
     <string name="status_bar_battery_style_hex">Hexagone</string>
-    <string name="status_bar_battery_style_wave">Vague</string>
-
     <!-- Status bar - Battery percentage -->
-    <string name="status_bar_battery_percentage_title">Pourcentage de batterie</string>
-    <string name="status_bar_battery_percentage_default">Masqué</string>
-    <string name="status_bar_battery_percentage_text_inside">À l\'intérieur de l\'icône</string>
-    <string name="status_bar_battery_percentage_text_next">À côté de l\'icône</string>
-
     <!-- Battery saver -->
-    <string name="battery_saver_refresh_rate_title">Réduire le taux de rafraîchissement</string>
-    <string name="battery_saver_refresh_rate_summary">Utiliser un taux de rafraîchissement de 60 Hz pour économiser l\'énergie lorsque l\'économiseur de batterie est activé</string>
-    <string name="battery_saver_refresh_rate_disabled_summary">Le taux de rafraîchissement extrême est activé</string>
-
     <!-- Screen Off animation -->
-    <string name="screen_off_animation_title">Animation d\'extinction de l\'écran</string>
-    <string name="screen_off_animation_default">Par défaut</string>
-    <string name="screen_off_animation_scale">Mise à l\'échelle</string>
-    <string name="screen_off_animation_iris">Iris</string>
     <string name="screen_off_animation_desaturate">Désaturation</string>
     <string name="screen_off_animation_shutter">Obturateur</string>
-
+    <!-- Status bar max notification -->
     <!-- Notification count -->
-    <string name="statusbar_notif_count_title">Afficher le nombre de notifications</string>
-    <string name="statusbar_notif_count_summary">Afficher le nombre de notifications en attente</string>
-    <string name="status_bar_quick_pull_down_title">Déroulement rapide</string>
-    <string name="status_bar_quick_pull_down_summary">%1$s de la barre d\'état déroule les paramètres rapides</string>
-    <string name="status_bar_quick_pull_down_off">Désactivé</string>
-    <string name="status_bar_quick_pull_down_right">Le côté droit</string>
-    <string name="status_bar_quick_pull_down_left">Le côté gauche</string>
-    <string name="status_bar_quick_pull_down_both">Les deux côtés</string>
-
     <!-- Statusbar colored icons -->
-    <string name="statusbar_colored_icons_title">Icônes colorées</string>
-    <string name="statusbar_colored_icons_summary">Utiliser les véritables icônes des applications pour les notifications dans la barre d\'état</string>
-
     <!-- Game Space -->
-    <string name="game_space_title">Espace de jeu</string>
-    <string name="game_space_summary">Améliorez votre expérience de jeu</string>
-
     <!-- Per-app volume -->
-    <string name="app_volume">Volume par application</string>
-    <string name="app_volume_title">Contrôle du volume par application</string>
-    <string name="app_volume_summary">Afficher le bouton de volume par application dans le panneau de volume</string>
-
     <!-- Themes -->
-    <string name="themes_icons_category">Icônes</string>
-    <string name="themes_animations_category">Animations</string>
-    <string name="themes_udfps_animation_title">Animation UDFPS</string>
-    <string name="themes_udfps_animation_summary">Définir le style d\'animation du lecteur d\'empreintes sous l\'écran</string>
-    <string name="themes_udfps_icon_title">Icône UDFPS</string>
-    <string name="themes_udfps_icon_summary">Définir le style d\'icône du lecteur d\'empreintes sous l\'écran</string>
-
     <!-- Access QS on lockscreen -->
-    <string name="show_qs_on_secure_keyguard_title">Paramètres rapides</string>
-    <string name="show_qs_on_secure_keyguard_summary">Autoriser l\'accès aux paramètres rapides sur l\'écran de verrouillage sécurisé</string>
-
     <!-- Miscellaneous -->
-    <string name="miscellaneous_spoofing_category">Usurpation</string>
-
     <!-- Keybox -->
-    <string name="keybox_title">Keybox</string>
-    <string name="keybox_summary">Gérer les données Keybox de l\'appareil</string>
-    <string name="keybox_data_title">Charger les données Keybox</string>
-    <string name="keybox_data_summary">Sélectionner un fichier XML Keybox à charger</string>
-    <string name="keybox_data_summary_loaded">Keybox %1$s chargée avec %2$d certificats (%3$s)</string>
-    <string name="keybox_data_loaded_summary">Keybox %1$s chargée avec %2$d certificats (%3$s)</string>
-    <string name="keybox_data_delete_title">Supprimer les données Keybox</string>
-    <string name="keybox_data_delete_summary">Supprimer les données Keybox actuellement chargées</string>
-    <string name="keybox_delete_content_description">Effacer les données Keybox</string>
-    <string name="keybox_toast_invalid_file_selected">Ce n\'est pas un fichier XML. Choisissez un fichier XML Keybox valide.</string>
-    <string name="keybox_toast_missing_data">XML Keybox invalide : champs requis manquants</string>
-    <string name="keybox_toast_file_loaded">Keybox chargée</string>
-    <string name="keybox_toast_file_cleared">Keybox effacée</string>
-    <string name="keybox_data_loaded">Données Keybox chargées avec succès</string>
-    <string name="keybox_data_cleared">Données Keybox effacées</string>
-    <string name="keybox_data_error">Échec du chargement des données Keybox</string>
-    <string name="keybox_data_invalid">Fichier XML Keybox invalide</string>
-
     <!-- PIF -->
-    <string name="pif_title">Play Integrity</string>
-    <string name="pif_summary">Gérer les données Play Integrity de l\'appareil pour les services Google Play</string>
-    <string name="pif_data_title">Sélectionner le fichier JSON PIF à usurper</string>
-    <string name="pif_data_summary">Sélectionner le JSON PIF utilisé pour l\'usurpation d\'attestation de propriétés pour les services Google et le Play Store. Cliquez sur le bouton de suppression pour réinitialiser les propriétés PIF et utiliser les propriétés dynamiques par défaut.</string>
-    <string name="pif_data_delete_title">Supprimer les données PIF</string>
-    <string name="pif_data_delete_summary">Supprimer les données PIF actuellement chargées</string>
-    <string name="pif_data_loaded">Données PIF chargées avec succès</string>
-    <string name="pif_data_loaded_summary">%1$d propriétés chargées (%2$s)</string>
-    <string name="pif_data_cleared">Données PIF effacées</string>
-    <string name="pif_data_error">Échec du chargement des données PIF</string>
-    <string name="pif_data_invalid">Fichier JSON PIF invalide</string>
-    <string name="pif_data_summary_loaded">Données PIF chargées : %1$d propriétés (%2$s)</string>
-    <string name="pif_delete_content_description">Effacer les données PIF</string>
-    <string name="pif_toast_invalid_file_selected">Ce n\'est pas un fichier JSON. Choisissez un fichier JSON PIF valide.</string>
-    <string name="pif_toast_file_loaded">JSON PIF chargé</string>
-    <string name="pif_toast_file_cleared">JSON PIF effacé</string>
     <!-- Miscellaneous/Spoofing/Play Integrity fix JSON update -->
-    <string name="toast_spoofing_success">pif.json téléchargé avec succès. Usurpation en tant que %1$s pour Play Integrity.</string>
-    <string name="toast_spoofing_failure">Échec de l\'usurpation des propriétés.</string>
-    <string name="update_pif_json_title">Mettre à jour Play Integrity Fix</string>
-    <string name="update_pif_json_summary">Mettre à jour l\'appareil d\'usurpation PIF, nécessite une connexion Internet.</string>
-    <string name="show_pif_properties_title">Propriétés Play Integrity Fix</string>
-    <string name="show_pif_properties_summary">Afficher toutes les propriétés PIF actuellement définies</string>
-    <string name="error_loading_properties">Erreur lors du chargement des propriétés PIF</string>
-    <string name="pif_spoofing_title">Sélectionner le fichier JSON PIF</string>
-    <string name="pif_spoofing_summary">Choisir le fichier JSON PIF à utiliser pour usurper Play Integrity</string>
-
     <!-- PIF Download Strings -->
-    <string name="download_pif_content_description">Télécharger PIF depuis notre API</string>
-    <string name="pif_toast_download_success">Données PIF téléchargées avec succès</string>
-    <string name="pif_toast_download_error">Échec du téléchargement des données PIF</string>
-    <string name="pif_toast_no_internet">Aucune connexion Internet</string>
-    <string name="pif_toast_invalid_json">JSON reçu invalide</string>
-
     <!-- GMS cert chain -->
-    <string name="gms_cert_chain_title">Désactiver le forçage de l\'intégrité forte</string>
-    <string name="gms_cert_chain_summary">Forcer l\'intégrité forte empêche le bon fonctionnement d\'applications comme Google Pay ; activer cette option corrige ce problème.</string>
     <!-- Play Integrity restriction -->
-    <string name="pi_restrict_to_gms_title">Restreindre l\'usurpation Play Integrity</string>
-    <string name="pi_restrict_to_gms_summary">Lorsque cette option est activée, l\'usurpation par Keybox est limitée aux paquets Google Play Integrity uniquement. Désactivez pour autoriser tous les paquets à utiliser l\'usurpation par Keybox.</string>
     <!-- Google Photos Spoof -->
-    <string name="gphotos_spoof_title">Stockage Photos illimité</string>
-    <string name="gphotos_spoof_summary">Faire passer votre appareil pour un Pixel XL uniquement pour l\'application Google Photos afin d\'offrir un stockage illimité pour les sauvegardes</string>
-
     <!-- Miscellaneous/Spoofing/Per-app spoofing -->
-    <string name="gameprops_title">Activer l\'usurpation par jeu</string>
-    <string name="gameprops_summary">Active les options d\'usurpation d\'appareil par jeu</string>
-    <string name="gameprops_load_json_title">Sélectionner le fichier JSON des propriétés de jeu</string>
-    <string name="gameprops_load_json_summary">Choisir le fichier JSON à utiliser pour usurper davantage de jeux</string>
-
     <!-- Vbmeta hash attestation -->
-    <string name="vbmeta_attestation_title">Correction auto de détection VBMeta</string>
-    <string name="vbmeta_attestation_summary">Effectuer une attestation de clé pour générer le hachage de démarrage vérifié au démarrage. Nécessite un redémarrage du système.</string>
-
     <!-- Lock screen -->
-    <string name="lock_screen_interface_category">Interface</string>
-    <string name="lock_screen_charging_stats_title">Statistiques de charge</string>
-    <string name="lock_screen_charging_stats_summary">Afficher le courant, la tension, la puissance et la température pendant la charge</string>
-
     <!-- Double tap to sleep on status bar or lockscreen -->
-    <string name="status_bar_double_tap_to_sleep_title">Appuyer pour mettre en veille</string>
-    <string name="status_bar_double_tap_to_sleep_summary">Appuyez deux fois sur la barre d\'état ou l\'écran de verrouillage pour éteindre l\'écran</string>
-
     <!-- more misc-->
-    <string name="quick_settings_miscellaneous_category">Paramètres rapides divers</string>
-    <string name="quick_settings_bluetooth_show_dialog_title">Boîte de dialogue de la tuile Bluetooth</string>
-    <string name="quick_settings_bluetooth_show_dialog_summary">Afficher la fenêtre Bluetooth ou basculer l\'état Bluetooth en appuyant sur la tuile</string>
-
     <!-- Ongoing action chip -->
-    <string name="ongoing_progress_settings_title">Pastille d\'action de la barre d\'état</string>
-    <string name="ongoing_progress_settings_summary">Options de la pastille d\'action de la barre d\'état</string>
-    <string name="ongoing_action_chip_title">Pastille d\'action en cours</string>
-    <string name="ongoing_action_chip_summary">Afficher un indicateur de progression dans la barre d\'état pour les actions en cours comme les téléchargements</string>
-    <string name="ongoing_action_chip_opacity_title">Opacité de la barre de progression</string>
-    <string name="ongoing_action_chip_opacity_summary">Ajuster l\'opacité de la pastille de progression</string>
-    <string name="compact_progress_mode_title">Indicateur de progression compact</string>
-    <string name="compact_progress_mode_summary">Utiliser un indicateur circulaire compact pour les actions en cours</string>
-    <string name="show_media_progress_title">Afficher la progression multimédia</string>
-    <string name="show_media_progress_summary">Afficher la progression de lecture multimédia dans la barre d\'état</string>
-    <string name="progress_footer_text">
-    La barre de progression de la barre d\'état fournit des mises à jour en temps réel pour la lecture multimédia ainsi que pour les téléchargements et envois actifs.
-    - 🎵 Progression multimédia :
-    • Affiche la progression de lecture pour la musique et la vidéo lorsqu\'un média est en cours.
-    • Un appui simple ouvre les commandes de lecture (piste précédente, piste suivante).
-    • Un double appui bascule entre lecture et pause.
-    • Un balayage vers la gauche passe à la piste précédente.
-    • Un balayage vers la droite passe à la piste suivante.
-    • Un appui long ouvre l\'application multimédia.
-    - 📥 Progression des téléchargements/envois :
-    • Affiche la progression des téléchargements et envois en cours.
-    • Se masque automatiquement lorsqu\'aucun transfert actif n\'est détecté.
-    • Un appui simple ouvre l\'application responsable du téléchargement.
-    La barre de progression bascule dynamiquement entre les états multimédia et téléchargement, vous offrant toujours les informations les plus pertinentes d\'un seul coup d\'œil.
-    </string>
-
     <!-- Bluetooth -->
-    <string name="status_bar_bluetooth_battery_title">Niveau de batterie Bluetooth</string>
-    <string name="status_bar_bluetooth_battery_summary">Afficher le niveau de batterie de l\'appareil Bluetooth connecté, si disponible</string>
-
     <!-- Sidebar -->
-    <string name="sidebar_title">Barre latérale</string>
-    <string name="sidebar_summary">Ouvrir rapidement des applications dans une fenêtre flottante</string>
-
     <!-- Freeform launch mode -->
-    <string name="freeform_launch_mode_title">Fenêtre flottante</string>
-    <string name="freeform_launch_mode_1">AOSP natif</string>
-    <string name="freeform_launch_mode_2">LMOFreeForm</string>
-
     <!-- Network traffic -->
-    <string name="network_traffic_settings_title">Moniteur de trafic réseau</string>
-    <string name="network_traffic_settings_summary">Afficher et personnaliser les niveaux actuels de trafic réseau</string>
-    <string name="network_traffic_location_title">Emplacement</string>
-    <string name="network_traffic_location_disable">Désactivé</string>
-    <string name="network_traffic_location_statusbar">Barre d\'état</string>
-    <string name="network_traffic_location_quick_statusbar">Barre d\'état rapide</string>
-    <string name="network_traffic_mode_title">Mode d\'affichage</string>
-    <string name="network_traffic_mode_up">Envoi uniquement</string>
-    <string name="network_traffic_mode_down">Réception uniquement</string>
-    <string name="network_traffic_mode_all">Envoi et réception</string>
-    <string name="network_traffic_autohide">Masquage automatique</string>
-    <string name="network_traffic_autohide_summary">Masquer le moniteur de trafic lorsqu\'il est inactif</string>
-    <string name="network_traffic_autohide_kilobits">kb/s</string>
-    <string name="network_traffic_autohide_kilobytes">ko/s</string>
-    <string name="network_traffic_autohide_threshold">Seuil d\'inactivité</string>
-    <string name="network_traffic_refresh_interval_title">Intervalle d\'actualisation</string>
-    <string name="network_traffic_refresh_interval_summary">Durée après laquelle la vitesse est remesurée</string>
-    <string name="network_traffic_units_title">Unités de mesure du trafic</string>
-    <string name="network_traffic_units_bits">Bits par seconde (b/s)</string>
-    <string name="network_traffic_units_kilobits">Kilobits par seconde (kb/s)</string>
-    <string name="network_traffic_units_megabits">Mégabits par seconde (Mb/s)</string>
-    <string name="network_traffic_units_bytes">Octets par seconde (o/s)</string>
-    <string name="network_traffic_units_kilobytes">Kilooctets par seconde (ko/s)</string>
-    <string name="network_traffic_units_megabytes">Mégaoctets par seconde (Mo/s)</string>
-    <string name="network_traffic_hidearrow">Masquer les flèches</string>
-    <string name="network_traffic_hidearrow_summary">Masquer les flèches de l\'indicateur de trafic réseau</string>
-
-    <string name="colors_title">Couleurs</string>
-    <string name="fonts_title">Polices</string>
-    <string name="fonts_summary">XPERIENCE123\nABCDEFGHIJKL\n0123456789</string>
-    <string name="theme_customization_lock_clock_title">Style d\'horloge</string>
-    <string name="theme_customization_lock_clock_summary">Modifier l\'apparence de l\'horloge sur l\'écran de verrouillage</string>
-
     <!-- Font styles -->
-    <string name="font_styles_title">Styles de police</string>
-    <string name="font_styles_summary">Changer le style de police système</string>
-    <string name="font_preview_text">Portez ce vieux\nwhisky au juge\nblond qui fume\n\nABCDEFGHIJKLM\nNOPQRSTUVWXYZ\nabcdefghijkl\nmnopqrstuvwxyz\n1234567890</string>
-    <string name="apply_button_text">Appliquer</string>
-    <string name="font_picker_select_font">Sélectionner une police</string>
     <string name="font_default_title">Police système par défaut</string>
-    <string name="font_active_badge">Active</string>
     <string name="font_preview_sample_line">Aa Bb Cc · Portez ce vieux whisky 123456</string>
     <string name="font_search_hint">Rechercher des polices</string>
     <string name="font_apply_success">Police appliquée : %1$s</string>
     <string name="font_apply_failed">Échec de l\'application de la police. Réessayez ou redémarrez.</string>
     <!-- Lockscreen Clock Highlight Guide -->
-    <string name="ls_clock_face_highlight_text">Balayez vers la gauche ou la droite pour prévisualiser les styles d\'horloge</string>
     <!-- Lockscreen Clock Revamp -->
-    <string name="ls_clock_custom_font_not_supported">L\'horloge sélectionnée ne prend pas en charge les polices personnalisées</string>
-    <string name="lockscreen_settings_title">Écran de verrouillage</string>
-    <string name="lockscreen_settings_summary">Personnaliser l\'interface de l\'écran de verrouillage</string>
     <!-- AOD custom image -->
-    <string name="lockscreen_title">Écran de verrouillage</string>
-    <string name="lockscreen_custom_image_enabled_title">Activer l\'image AOD de l\'écran de verrouillage</string>
-    <string name="lockscreen_custom_image_title">Image AOD de l\'écran de verrouillage</string>
-    <string name="lockscreen_custom_image_summary">Définir une image AOD personnalisée sur l\'écran de verrouillage</string>
-    <string name="lockscreen_custom_image_pick_summary">Sélectionner une image AOD depuis la galerie</string>
-
     <!-- Depth Wallpaper -->
-    <string name="dw_file_header_select_title">Sélectionner le sujet du fond d\'écran avec profondeur</string>
-    <string name="dw_file_header_select_summary">Sélectionner l\'image du sujet depuis le stockage.</string>
-    <string name="dw_wallpaper_enabled_title">Fond d\'écran avec profondeur</string>
-    <string name="dw_wallpaper_enabled_summary">Activer le fond d\'écran avec effet de profondeur inspiré d\'iOS. Nécessite une image de sujet.</string>
-    <string name="dw_wallpaper_opacity_title">Opacité du fond d\'écran avec profondeur</string>
-    <string name="depth_wallpaper_offset_x_title">Décalage horizontal du fond d\'écran avec profondeur</string>
-    <string name="depth_wallpaper_offset_y_title">Décalage vertical du fond d\'écran avec profondeur</string>
-    <string name="dw_footer_text">
-        La fonction de fond d\'écran avec profondeur, inspirée de la segmentation de sujet d\'iOS, permet de superposer un sujet devant l\'horloge de l\'écran de verrouillage pour créer un effet de profondeur.\n\nPour configurer le fond d\'écran avec profondeur :\n1. Définissez un fond d\'écran contenant le sujet ou un arrière-plan sur lequel vous souhaitez superposer le sujet.\n2. Sélectionnez l\'image du sujet à détourer ; cette image sera affichée par-dessus l\'horloge de l\'écran de verrouillage.\n3. Ajustez les décalages et l\'opacité selon vos préférences.
-    </string>
-
     <!-- Lockscreen categories -->
-    <string name="lockscreen_interface_category">Interface</string>
-
-    <!-- Lockscreen widgets -->
-    <string name="lockscreen_widgets_title">Widgets de l\'écran de verrouillage</string>
-    <string name="lockscreen_widgets_enabled_title">Activer les widgets sur l\'écran de verrouillage</string>
-    <string name="lockscreen_widgets_enabled_summary">Ajouter des widgets à l\'écran de verrouillage</string>
-    <string name="lockscreen_display_widgets_title">Widget d\'informations sur l\'appareil</string>
-    <string name="lockscreen_display_widgets_summary">Afficher le widget d\'informations sur l\'appareil sur l\'écran de verrouillage</string>
-    <string name="large_widgets_category_title">Grands widgets</string>
-    <string name="main_custom_widgets1">Grand widget 1</string>
-    <string name="main_custom_widgets2">Grand widget 2</string>
-    <string name="mini_widgets_category_title">Mini widgets</string>
-    <string name="custom_widgets1">Mini widget 1</string>
-    <string name="custom_widgets2">Mini widget 2</string>
-    <string name="custom_widgets3">Mini widget 3</string>
-    <string name="custom_widgets4">Mini widget 4</string>
-    <string name="camera">Appareil photo</string>
-    <string name="clock_timer">Horloge / Minuteur</string>
-    <string name="calculator">Calculatrice</string>
-    <string name="gallery">Galerie</string>
-    <string name="media">Lecteur multimédia</string>
-    <string name="torch">Lampe torche</string>
-    <string name="controls_media_button_play">Lecture</string>
-    <string name="weather">Météo</string>
-    <string name="wifi">Wi-Fi</string>
-    <string name="data">Données mobiles</string>
-    <string name="ringer">Sonnerie</string>
-    <string name="bt">Bluetooth</string>
-    <string name="hotspot">Point d\'accès</string>
-    <string name="wallet">Portefeuille</string>
-    <string name="lockscreen_shortcut_qr">Lecteur de code QR</string>
-
+    <!-- Lockscreen widgets  -->
     <!-- Weather -->
-    <string name="weather_settings_title">Paramètres météo</string>
-    <string name="weather_settings_summary">Configurer le pack d\'icônes et le service météo</string>
-    <string name="lockscreen_weather_category">Météo</string>
-    <string name="lockscreen_weather_title">Mise à jour météo</string>
-    <string name="lockscreen_weather_summary">Afficher la météo actuelle</string>
-    <string name="lockscreen_weather_enabled_info">Nécessite que le service météo soit activé</string>
-    <string name="lockscreen_weather_location_title">Position actuelle</string>
-    <string name="lockscreen_weather_location_summary">Afficher le lieu météo actuel</string>
-    <string name="lockscreen_weather_text_title">Conditions actuelles</string>
-    <string name="lockscreen_weather_text_summary">Afficher le résumé des conditions météo actuelles</string>
-    <string name="lockscreen_weather_style_title">Style Pixel</string>
-    <string name="lockscreen_weather_style_summary">Afficher la météo sur une ligne séparée</string>
-
     <!-- AOD Settings -->
-    <string name="aod_display_category_title">Écran toujours actif (AOD)</string>
-    <string name="aod_pulse_category_title">Impulsion / Veille</string>
-
     <!-- Statusbar Clock background chip -->
-    <string name="statusbar_clock_chip_title">Pastille d\'arrière-plan</string>
-    <string name="statusbar_clock_chip_summary">Afficher une pastille accentuée derrière l\'horloge</string>
-    <string name="solid_accent">Couleur d\'accentuation unie</string>
-    <string name="outline">Contour</string>
-    <string name="solid_accent_gradient">Dégradé de couleur d\'accentuation unie</string>
-    <string name="solid_gradient">Dégradé latéral uni</string>
-    <string name="solid_gradient_corner">Dégradé d\'accentuation anguleux</string>
-    <string name="solid_gradient_void">Dégradé Vide</string>
-    <string name="solid_gradient_neumorph">Dégradé néomorphique</string>
-    <string name="solid_gradient_stroke">Contour dégradé net</string>
-    <string name="solid_accent_transperent">Accentuation transparente</string>
-    <string name="solid_gradient_light">Dégradé clair</string>
-    <string name="solid_gradient_shape">Coin dégradé net</string>
-    <string name="solid_gradient_void_light">Dégradé Vide clair</string>
-
     <!-- Custom Clock Style -->
-    <string name="lockscreen_clock_category_title">Horloge de l\'écran de verrouillage</string>
-    <string name="lockscreen_clock_category_summary">Configurer les styles d\'horloge de l\'écran de verrouillage</string>
-    <string name="custom_clock_style">Style d\'horloge personnalisé</string>
-
     <!-- Doze settings -->
-    <string name="doze_display_title">Affichage ambiant</string>
-    <string name="doze_display_summary">Configurer les paramètres de l\'affichage ambiant</string>
-
-    <string name="qs_header_needs_gallery">Vous devez installer une application de galerie !</string>
-
-    <string name="custom_aod_image_not_supported">Le style d\'horloge actuel ne prend pas en charge les images personnalisées</string>
-    <string name="custom_aod_image_not_set">Appuyer pour sélectionner une image personnalisée</string>
-    <string name="custom_aod_image_saved">Image personnalisée enregistrée avec succès</string>
-    <string name="custom_aod_image_save_failed">Échec de l\'enregistrement de l\'image</string>
-    <string name="custom_aod_image_save_error">Erreur lors de l\'enregistrement de l\'image</string>
-
     <!-- Now Bar -->
-    <string name="keyguard_now_bar_enabled_title">Now Bar</string>
-    <string name="keyguard_now_bar_enabled_summary">Activer les widgets Now Bar sur l\'écran de verrouillage</string>
-
     <!-- Nowbar height -->
-    <string name="now_bar_height_title">Hauteur de la Nowbar</string>
-    <string name="now_bar_height_summary">Ajuster la hauteur de la Nowbar</string>
-
     <!-- AOD wallpaper -->
-    <string name="aod_wallpaper_title">Fond d\'écran AOD</string>
-    <string name="aod_wallpaper_summary">Afficher le fond d\'écran lorsque l\'AOD est activé</string>
-
-    <string name="default_clock_name">Horloge par défaut</string>
-
     <!-- Peek Display -->
-    <string name="peek_display_notifications_title">Aperçu des notifications</string>
-    <string name="peek_display_notifications_summary">Activer le style minimaliste des notifications sur l\'écran de verrouillage</string>
-    <string name="peek_display_location_title">Emplacement de l\'aperçu</string>
-    <string name="peek_display_bottom_margin_title">Marge supérieure de l\'aperçu (en bas)</string>
-    <string name="top">Haut</string>
-    <string name="bottom">Bas</string>
-
     <!-- Peek Display Styles -->
-    <string name="peek_display_minimalist">Minimaliste</string>
-    <string name="peek_display_style_title">Style d\'aperçu des notifications</string>
-
     <!-- Wallpaper Styles -->
-    <string name="wallpaper_settings_title">Styles de fond d\'écran</string>
-    <string name="wallpaper_settings_summary">Configurer les styles et paramètres de fond d\'écran</string>
-    <string name="wallpaper_blur_title">Flou du fond d\'écran</string>
-    <string name="wallpaper_blur_summary">Activer ou désactiver l\'effet de flou du fond d\'écran</string>
-    <string name="wallpaper_blur_filter">Style de flou du fond d\'écran</string>
-    <string name="wallpaper_dim_title">Assombrissement du fond d\'écran</string>
-    <string name="wallpaper_dim_level_title">Niveau d\'assombrissement du fond d\'écran</string>
-    <string name="wallpaper_dim_level_summary">Configurer le niveau d\'assombrissement du fond d\'écran</string>
-    <string name="glass_blur">Flou verre</string>
-    <string name="frosted_blur">Flou givré</string>
-    <string name="wallpaper_styles_footer">
-        Pour que les styles de fond d\'écran fonctionnent efficacement, vous devez définir les fonds d\'écran de verrouillage et d\'accueil séparément.\nLe même fond d\'écran peut être utilisé, mais il ne doit pas être appliqué simultanément aux deux écrans.\nCela reste facultatif si vous utilisez l\'option LES DEUX pour les styles de flou et d\'assombrissement.
-    </string>
-    <string name="monet_engine_color_source_both">Les deux (par défaut)</string>
-    <string name="monet_engine_color_source_home">Fond d\'écran d\'accueil</string>
-    <string name="monet_engine_color_source_lock">Fond d\'écran de verrouillage</string>
-
     <!-- Lockscreen Widgets Styles -->
-    <string name="lockscreen_widgets_style_title">Style des widgets de l\'écran de verrouillage</string>
-    <string name="lockscreen_widgets_style1">Material arrondi</string>
-    <string name="lockscreen_widgets_style2">Material carré</string>
-    <string name="lockscreen_widgets_style3">Translucide (carré)</string>
-    <string name="lockscreen_widgets_style4">Translucide (arrondi)</string>
-    <string name="lockscreen_widgets_transparency_title">Transparence du style translucide</string>
-    <string name="lockscreen_widgets_transparency_summary">Configurer le niveau d\'opacité des widgets de style translucide</string>
-
     <!-- Apply Button -->
-    <string name="apply_change_button_title">Appliquer</string>
-
     <!-- WiFi Standard icon -->
-    <string name="wifi_standard_icon_title">Norme Wi-Fi</string>
-    <string name="wifi_standard_icon_summary">Afficher la norme Wi-Fi à côté de l\'icône de signal Wi-Fi</string>
-
     <!-- Monet settings -->
-    <string name="monet_settings">Paramètres Monet</string>
-    <string name="monet_settings_title">Personnalisation Monet</string>
-    <string name="monet_settings_sammary">Personnaliser le moteur de thème dynamique</string>
-    <string name="monet_engine_custom_color_title">Couleur d\'accentuation</string>
-    <string name="monet_engine_custom_color_summary">Choisir une couleur personnalisée pour l\'accentuation</string>
-    <string name="monet_engine_custom_bgcolor_title">Couleur d\'arrière-plan</string>
-    <string name="monet_engine_custom_bgcolor_summary">Choisir une couleur personnalisée pour l\'arrière-plan</string>
-    <string name="monet_engine_color_override_title">Couleur personnalisée</string>
-    <string name="monet_engine_luminance_factor_title">Luminance</string>
-    <string name="monet_engine_luminance_factor_summary">Des valeurs plus élevées produisent des couleurs plus lumineuses</string>
-    <string name="monet_engine_chroma_factor_title">Facteur de saturation</string>
-    <string name="monet_engine_chroma_factor_summary">Des valeurs plus élevées produisent des couleurs plus intenses</string>
-    <string name="monet_engine_whole_palette_title">Palette complète</string>
-    <string name="monet_engine_whole_palette_summary">Appliquer la luminance et la saturation également aux couleurs secondaires</string>
-    <string name="monet_engine_tint_background_title">Teinter l\'arrière-plan</string>
-    <string name="monet_engine_tint_background_summary">Appliquer la luminance et la saturation également aux couleurs d\'arrière-plan</string>
-    <string name="monet_engine_style_title">Style de thème</string>
-    <string name="monet_engine_style_tonal_spot">Point tonal (par défaut)</string>
-    <string name="monet_engine_style_vibrant">Éclatant</string>
-    <string name="monet_engine_style_expressive">Expressif</string>
-    <string name="monet_engine_style_spritz">Spritz</string>
-    <string name="monet_engine_style_rainbow">Arc-en-ciel</string>
-    <string name="monet_engine_style_fruit_salad">Salade de fruits</string>
-    <string name="monet_engine_style_content">Contenu</string>
-    <string name="monet_engine_style_monochromatic">Monochrome</string>
-    <string name="monet_engine_color_source_title">Source des couleurs</string>
-    <string name="monet_engine_color_source_preset">Prédéfinie</string>
-    <string name="monet_engine_wallpaper_color_title">Sélectionner une autre couleur d\'accentuation depuis votre fond d\'écran</string>
-    <string name="monet_engine_wallpaper_color_summary">Sélecteur de couleur du fond d\'écran</string>
-    <string name="monet_engine_wallpaper_color_not_available">Non disponible</string>
-
     <!-- Island Notification -->
-    <string name="island_notification_title">Notification Island</string>
-    <string name="island_notification_summary">Afficher les notifications flottantes dans le style Dynamic Island</string>
-    <string name="island_notification_footer_text">
-        Inspirée de la Dynamic Island d\'iOS, la fonction Notification Island transforme les notifications flottantes d\'Android en un utilitaire compact et rapidement accessible.\n\nLes commandes rapides d\'Island incluent les fonctionnalités suivantes :\n1. Appuyez sur la notification Island pour répondre rapidement aux appels.\n2. Appuyez longuement sur la notification Island pour refuser les appels.\n3. Appuyez longuement sur la notification Island pour développer l\'aperçu de la notification.
-    </string>
-
-    <!-- Statusbar RR -->
-    <string name="show_refresh_rate_title">Afficher le taux de rafraîchissement</string>
-    <string name="show_refresh_rate_summary">Affiche le taux de rafraîchissement actuel (Hz) dans la barre d\'état.</string>
-
-    <!-- Dynamic island -->
-    <string name="dynamic_island">Dynamic Island (Bêta)</string>
-    <string name="dynamic_island_summary">Dynamic Island inspirée d\'iOS. Pour l\'instant, elle s\'affiche uniquement lors de la lecture musicale, mais sera enrichie au fil du temps.</string>
-
+    <!--Statusbar RR -->
+    <!-- Dynamic island-->
     <!-- Battery adviser -->
-    <string name="battery_adviser">Conseiller batterie</string>
-    <string name="battery_adviser_summary">Prédictions de charge système et de santé de la batterie</string>
-
     <!-- Power menu -->
-    <string name="power_menu_title">Menu d\'alimentation</string>
-    <string name="power_menu_summary">Personnaliser les options du menu d\'alimentation</string>
-    <string name="power_menu_actions_title">Actions</string>
-    <string name="power_menu_screenshot_title">Capture d\'écran</string>
-    <string name="power_menu_screenshot_summary">Appui long pour une capture d\'écran partielle</string>
-    <string name="power_menu_advanced_title">Options de redémarrage avancé</string>
-    <string name="power_menu_airplane_title">Mode Avion</string>
-    <string name="power_menu_torch_title">Lampe torche</string>
-    <string name="power_menu_settings_title">Paramètres</string>
-    <string name="power_menu_lockdown_title">Verrouillage complet</string>
-    <string name="power_menu_lockdown_unavailable">Le verrouillage complet est désactivé car l\'écran de verrouillage n\'est pas sécurisé</string>
-    <string name="power_menu_soundpanel_title">Panneau de volume</string>
-    <string name="power_menu_users_title">Utilisateurs</string>
-    <string name="power_menu_logout_title">Déconnexion</string>
-    <string name="power_menu_emergency_title">Urgence</string>
-    <string name="power_menu_devicecontrols_title">Commandes de l\'appareil</string>
-
     <!-- Advanced restart options -->
-    <string name="advanced_reboot_title">Redémarrage avancé</string>
-    <string name="advanced_reboot_summary">Une fois déverrouillé, inclure des options dans le menu d\'alimentation pour redémarrer en mode récupération ou bootloader</string>
-    <string name="advanced_reboot_secured_title">Écran de verrouillage sécurisé</string>
-    <string name="advanced_reboot_secured_summary">Afficher les options de redémarrage avancé sur l\'écran de verrouillage sécurisé</string>
-
     <!-- Text shown for the title of the restart systemui option -->
-    <string name="power_menu_restart_systemui_title">Redémarrer SystemUI</string>
-
     <!-- Hide applist -->
-    <string name="hide_applist_title">Masquer la liste d\'applications</string>
-    <string name="hide_applist_summary">Empêcher les applications de détecter les applications sélectionnées</string>
-    <string name="menu_show_overlay">Afficher les superpositions</string>
-    <string name="menu_hide_overlay">Masquer les superpositions</string>
-
     <!-- Buttons title -->
-    <string name="volume_category">Boutons de volume</string>
-    <string name="volume_keys_title">Touches de volume</string>
-    <string name="powermenu_title">Menu d\'alimentation</string>
-
-    <string name="volume_panel_on_left_title">Panneau de volume à gauche</string>
-    <string name="volume_panel_on_left_summary">Afficher le panneau de volume sur le côté gauche de l\'écran</string>
-
     <!-- Power menu on secure lockscreen -->
-    <string name="lockscreen_enable_power_menu_title">Menu d\'alimentation</string>
-    <string name="lockscreen_enable_power_menu_cat">Menu d\'alimentation</string>
-    <string name="lockscreen_enable_power_menu_summary">Autoriser l\'accès au menu d\'alimentation sur l\'écran de verrouillage sécurisé</string>
-
     <!-- Edge Light -->
-    <string name="notifications_edge_light_title">Éclairage latéral</string>
-    <string name="notifications_edge_light_summary">Illuminer les bords latéraux de l\'écran lors de l\'impulsion d\'une notification</string>
-    <string name="notifications_edge_light_enable_ttile">Activer</string>
     <!-- Notifications/Edge light -->
-    <string name="edge_light_summary">Illuminer les bords latéraux de l\'écran lors de l\'impulsion d\'une notification</string>
-    <string name="edge_light_color_mode_title">Mode de couleur</string>
-    <string name="edge_light_pulse_count_title">Nombre d\'impulsions</string>
-    <string name="edge_light_pulse_count_summary">Nombre d\'impulsions de l\'éclairage latéral</string>
-    <string name="edge_light_stroke_width_title">Épaisseur du trait</string>
-    <string name="edge_light_stroke_width_summary">Définir l\'épaisseur des barres d\'éclairage latéral</string>
-    <string name="edge_light_style_title">Style de rendu</string>
-    <string name="edge_light_style_default">Par défaut (gauche/droite)</string>
-    <string name="edge_light_style_frame">Cadre (tous les côtés)</string>
-    <string name="edge_light_animation_effect_title">Effet d\'animation</string>
-    <string name="edge_light_animation_effect_none">Standard</string>
-    <string name="edge_light_animation_effect_breathing">Respiration</string>
-    <string name="edge_light_animation_effect_wave">Vague</string>
-    <string name="edge_light_animation_effect_sparkle">Étincelle</string>
-    <string name="edge_light_animation_effect_chase">Poursuite</string>
-    <string name="edge_light_animation_effect_comet">Comète</string>
-    <string name="accent_color">Couleur d\'accentuation (par défaut)</string>
-    <string name="notification_color">Couleur de la notification</string>
-    <string name="wallpaper_color">Couleur du fond d\'écran</string>
-    <string name="rainbow_color">Couleur dégradée arc-en-ciel</string>
-    <string name="custom_color">Couleur personnalisée</string>
     <string name="edge_light_spread_title">Dispersion du halo</string>
     <string name="edge_light_spread_summary">Distance d\'extension du halo vers l\'intérieur depuis le bord</string>
     <string name="edge_light_intensity_title">Intensité du halo</string>
     <string name="edge_light_intensity_summary">Luminosité maximale de l\'effet lumineux</string>
-
-    <string name="ios_style">Panneau de contrôle style iOS</string>
-    <string name="ios_style_summary">Afficher les curseurs de luminosité et de volume ainsi que le lecteur musical de style iOS dans les paramètres rapides étendus</string>
-
     <string name="qs_samsung_style_title">Centre de contrôle inspiré de Samsung One UI</string>
     <string name="qs_samsung_style_summary">Panneau de contrôle flottant à doubles curseurs et cartes inspiré de One UI 9</string>
     <string name="qs_media_wave_progress_title">Barre de progression multimédia en vague</string>
     <string name="qs_media_wave_progress_summary">Afficher une vague aurore fluide inspirée de One UI 9 dans les lecteurs multimédias de l\'écran de verrouillage et du volet de notifications</string>
     <string name="beta_feature_title">Fonctionnalité bêta</string>
     <string name="beta_feature_desc">Cette fonctionnalité est en cours de développement actif et peut présenter des bugs visuels ou de performance.</string>
-
     <!-- Cutout Progress -->
-    <string name="cutout_progress_title">Anneau de progression autour du poinçon</string>
-    <string name="cutout_progress_summary">Afficher un anneau de progression autour de la découpe caméra</string>
-    <string name="cutout_progress_enabled_title">Activer l\'anneau de progression autour du poinçon</string>
-    <string name="cutout_progress_enabled_summary">Afficher un anneau de progression autour de la découpe caméra pendant les téléchargements</string>
-    <string name="cutout_progress_cat_appearance">Apparence</string>
-    <string name="cutout_progress_cat_behaviour">Comportement</string>
-    <string name="cutout_progress_cat_bg_ring">Anneau d\'arrière-plan</string>
-    <string name="cutout_progress_cat_finish">Animation de fin</string>
-    <string name="cutout_progress_cat_geometry">Géométrie de l\'anneau</string>
-    <string name="cutout_progress_cat_labels">Étiquettes</string>
-    <string name="cutout_progress_cat_badge">Badge du nombre de téléchargements</string>
-    <string name="cutout_progress_ring_color_title">Couleur personnalisée de l\'anneau</string>
-    <string name="cutout_progress_error_color_title">Couleur d\'erreur</string>
-    <string name="cutout_progress_finish_flash_color_title">Couleur du flash de fin</string>
-    <string name="cutout_progress_bg_ring_color_title">Couleur de l\'anneau d\'arrière-plan</string>
-    <string name="cutout_progress_opacity_title">Opacité de l\'anneau</string>
-    <string name="cutout_progress_stroke_width_title">Épaisseur du trait</string>
-    <string name="cutout_progress_ring_gap_title">Espacement de l\'anneau (dégagement du poinçon)</string>
-    <string name="cutout_progress_clockwise_title">Sens horaire</string>
-    <string name="cutout_progress_clockwise_summary">Remplir l\'anneau dans le sens horaire ; désactiver pour le sens antihoraire</string>
-    <string name="cutout_progress_min_vis_title">Durée minimale d\'affichage</string>
-    <string name="cutout_progress_min_vis_summary">Maintenir l\'anneau visible pendant une durée minimale pour éviter le clignotement des téléchargements courts</string>
-    <string name="cutout_progress_min_vis_ms_title">Durée minimale</string>
-    <string name="cutout_progress_easing_title">Lissage de la progression</string>
-    <string name="cutout_progress_bg_ring_enabled_title">Afficher l\'anneau d\'arrière-plan</string>
-    <string name="cutout_progress_bg_ring_enabled_summary">Dessiner un anneau complet discret derrière l\'arc de progression</string>
-    <string name="cutout_progress_bg_ring_opacity_title">Opacité de l\'anneau d\'arrière-plan</string>
-    <string name="cutout_progress_finish_style_title">Style d\'animation de fin</string>
-    <string name="cutout_progress_finish_hold_title">Durée de maintien</string>
-    <string name="cutout_progress_finish_exit_title">Durée de disparition</string>
-    <string name="cutout_progress_finish_flash_title">Utiliser la couleur de flash à la fin</string>
-    <string name="cutout_progress_finish_flash_summary">Faire clignoter brièvement l\'anneau avec la couleur de flash une fois terminé</string>
-    <string name="cutout_progress_pulse_title">Impulsion d\'achèvement</string>
-    <string name="cutout_progress_pulse_summary">Brève impulsion lumineuse avant l\'animation de fin</string>
-    <string name="cutout_progress_path_mode_title">Mode capsule / pilule</string>
-    <string name="cutout_progress_path_mode_summary">Utiliser un tracé en forme de pilule (pour les découpes allongées)</string>
-    <string name="cutout_progress_scale_x_title">Échelle horizontale</string>
-    <string name="cutout_progress_scale_y_title">Échelle verticale</string>
-    <string name="cutout_progress_offset_x_title">Décalage horizontal</string>
-    <string name="cutout_progress_offset_y_title">Décalage vertical</string>
-    <string name="cutout_progress_percent_enabled_title">Afficher le pourcentage</string>
-    <string name="cutout_progress_percent_enabled_summary">Afficher la progression actuelle du téléchargement en pourcentage</string>
-    <string name="cutout_progress_percent_size_title">Taille du texte du pourcentage</string>
-    <string name="cutout_progress_percent_bold_title">Pourcentage en gras</string>
-    <string name="cutout_progress_percent_position_title">Position du pourcentage</string>
-    <string name="cutout_progress_filename_enabled_title">Afficher le nom du fichier</string>
-    <string name="cutout_progress_filename_enabled_summary">Afficher le nom du fichier en cours de téléchargement</string>
-    <string name="cutout_progress_filename_size_title">Taille du texte du nom de fichier</string>
-    <string name="cutout_progress_filename_bold_title">Nom de fichier en gras</string>
-    <string name="cutout_progress_filename_position_title">Position du nom de fichier</string>
-    <string name="cutout_progress_filename_max_chars_title">Longueur maximale du nom de fichier</string>
-    <string name="cutout_progress_filename_truncate_title">Troncature du nom de fichier</string>
-    <string name="cutout_progress_badge_title">Afficher le badge du nombre de téléchargements</string>
-    <string name="cutout_progress_badge_summary">Afficher un badge pilule indiquant le nombre de téléchargements actifs</string>
-    <string name="cutout_progress_badge_size_title">Taille du texte du badge</string>
-    <string name="cutout_progress_badge_offset_x_title">Décalage horizontal du badge</string>
-    <string name="cutout_progress_badge_offset_y_title">Décalage vertical du badge</string>
-    <string name="cutout_progress_ring_color_mode_title">Couleur de l\'anneau</string>
-    <string name="cutout_progress_color_picker_title">Choisir une couleur</string>
-    <string name="cutout_progress_ring_color_mode_accent">Accentuation</string>
-    <string name="cutout_progress_ring_color_mode_rainbow">Arc-en-ciel</string>
-    <string name="cutout_progress_ring_color_mode_custom">Personnalisée</string>
-    <string name="cutout_progress_cat_glow">Effet lumineux</string>
-    <string name="cutout_progress_glow_enabled_title">Effet lumineux</string>
-    <string name="cutout_progress_glow_enabled_summary">Halo autour de l\'anneau de progression</string>
-    <string name="cutout_progress_glow_radius_title">Rayon du halo</string>
-
     <!-- Charging Ring -->
-    <string name="cutout_progress_cat_battery">Anneau de batterie</string>
-    <string name="cutout_progress_battery_indicator_title">Afficher l\'indicateur de batterie</string>
-    <string name="cutout_progress_battery_indicator_summary">Afficher le niveau de batterie sous forme d\'anneau symétrique autour du poinçon pendant la charge ou une fois chargé</string>
-    <string name="cutout_progress_charging_ring_title">Afficher l\'anneau de charge</string>
-    <string name="cutout_progress_charging_ring_summary">Afficher le niveau de batterie sous forme d\'anneau symétrique autour du poinçon pendant la charge</string>
-    <string name="cutout_progress_charging_pulse_title">Animation d\'impulsion de charge</string>
-    <string name="cutout_progress_charging_pulse_summary">Animer une impulsion répétée du centre vers l\'extérieur pendant la charge</string>
-
     <!-- Music Ring -->
-    <string name="cutout_progress_cat_music">Anneau musical</string>
-    <string name="cutout_progress_music_title">Activer l\'anneau musical</string>
-    <string name="cutout_progress_music_summary">Afficher un anneau visualiseur suivant la lecture multimédia en cours</string>
-    <string name="cutout_progress_music_color_mode_title">Mode de couleur</string>
-    <string name="cutout_progress_music_color_mode_album_icon">Couleur de l\'icône d\'album</string>
-    <string name="cutout_progress_music_color_mode_accent">Accentuation système</string>
-    <string name="cutout_progress_music_color_mode_album_art">Pochette d\'album</string>
-    <string name="cutout_progress_music_color_mode_custom">Couleur personnalisée</string>
-    <string name="cutout_progress_music_custom_color_title">Couleur personnalisée</string>
-    <string name="cutout_progress_music_opacity_title">Opacité de l\'anneau</string>
-    <string name="cutout_progress_music_stroke_title">Épaisseur du trait</string>
-    <string name="cutout_progress_music_clockwise_title">Sens horaire</string>
-    <string name="cutout_progress_music_aod_title">Afficher sur l\'AOD</string>
-    <string name="cutout_progress_music_aod_summary">Maintenir l\'anneau musical visible sur l\'affichage ambiant</string>
-
     <!-- Ambient display -->
-    <string name="ambient_display_category_title">Catégorie d\'affichage ambiant</string>
-    <string name="ambient_bottom_title">Bas de l\'AOD</string>
-    <string name="ambient_battery_disable_title">Désactivé</string>
-    <string name="ambient_battery_percent_title">Niveau de batterie</string>
-    <string name="ambient_battery_both_title">Batterie (niveau et température)</string>
-    <string name="ambient_battery_cpu_battery_temperature_title">Niveau de batterie, température (batterie et CPU)</string>
-    <string name="ambient_user_name_title">Nom d\'utilisateur</string>
-    <string name="display_icon_title">Icônes</string>
-    <string name="display_icon_summary">Afficher les icônes avec le niveau et la température</string>
-
     <!-- Now Playing -->
-    <string name="nowplaying_title">En cours de lecture</string>
-    <string name="nowplaying_summary">Afficher les informations de la musique en cours sur l\'écran de verrouillage et l\'AOD</string>
-    <string name="nowplaying_appearance_title">Apparence</string>
     <string name="nowplaying_color_mode_title">Mode de couleur du texte</string>
-    <string name="nowplaying_vertical_position_title">Position verticale</string>
-    <string name="nowplaying_vertical_position_summary">Ajuster la position du haut vers le bas de l\'écran</string>
-    <string name="nowplaying_track_text_size_title">Taille du titre de piste</string>
-    <string name="nowplaying_track_text_size_summary">Taille du texte du titre de la piste</string>
-    <string name="nowplaying_artist_text_size_title">Taille du nom d\'artiste</string>
-    <string name="nowplaying_artist_text_size_summary">Taille du texte du nom de l\'artiste ou de l\'album</string>
-    <string name="nowplaying_display_title">Options d\'affichage</string>
-    <string name="nowplaying_show_on_lockscreen_title">Afficher sur l\'écran de verrouillage</string>
-    <string name="nowplaying_show_on_lockscreen_summary">Afficher les infos musicales lorsque l\'appareil est verrouillé</string>
-    <string name="nowplaying_icon_style_title">Style d\'icône</string>
-    <string name="nowplaying_icon_style_summary">Choisir l\'icône à afficher</string>
-    <string name="nowplaying_icon_size_title">Taille de l\'icône</string>
-    <string name="nowplaying_icon_size_summary">Ajuster la taille de l\'icône</string>
-    <string name="nowplaying_show_on_aod_title">Afficher sur l\'écran toujours actif</string>
-    <string name="nowplaying_show_on_aod_summary">Afficher les infos musicales sur l\'affichage ambiant</string>
-    <string name="nowplaying_compact_style_title">Style compact</string>
-    <string name="nowplaying_compact_style_summary">Afficher sur une seule ligne avec la taille du texte du titre</string>
-    <string name="nowplaying_info_summary">En cours de lecture affiche le titre et l\'artiste de la musique en cours sur l\'écran de verrouillage et l\'écran toujours actif. Il apparaît automatiquement lors de la lecture et disparaît à l\'arrêt. Sa position peut être ajustée partout entre le haut et le bas de l\'écran.</string>
-    <string name="nowplaying_expand_dialog">Développer la fenêtre</string>
-    <string name="nowplaying_expand_dialog_summary">Développer la fenêtre En cours de lecture</string>
     <string name="nowplaying_lyrics_mode_title">Mode paroles</string>
     <string name="nowplaying_lyrics_mode_summary">Afficher les paroles synchronisées au lieu du titre et de l\'icône</string>
     <string name="nowplaying_pixel_native_footer">Cet appareil propose déjà En cours de lecture nativement via l\'indication ambiante Pixel. Ces paramètres sont indisponibles tant que la version intégrée est active.</string>
     <string name="status_bar_lyric_title">Paroles dans la barre d\'état</string>
     <string name="status_bar_lyric_summary">Afficher les paroles dans la barre d\'état</string>
-
-    <string name="enable">Activer</string>
-    <string name="disable">Désactiver</string>
-
     <!-- Ripple Shape -->
-    <string name="ripple_shape_title">Forme de l\'onde de charge</string>
-
     <!-- Dynamic charging animation -->
-    <string name="wireless_charging_dynamic_color_title">Couleur de charge dynamique</string>
-    <string name="wireless_charging_dynamic_color_summary">Utiliser le niveau de batterie pour déterminer la couleur de l\'animation d\'onde de charge</string>
-
     <!-- Charging animation -->
-    <string name="lock_screen_charging_category">Animation de charge sur l\'écran de verrouillage</string>
-    <string name="charging_animation_title">Animation de charge</string>
-    <string name="charging_animation_summary">Afficher une animation lorsque l\'appareil est branché</string>
-
     <!-- Multi Audio Focus -->
-    <string name="multi_audio_focus_title">Focus audio multiple</string>
-    <string name="multi_audio_focus_summary">Autoriser plusieurs applications à lire de l\'audio simultanément</string>
-
     <!-- Running services - Background processes tab -->
-    <string name="background_processes_settings_title">Processus en arrière-plan</string>
-
     <!-- Miscellaneous/Spoofing -->
-    <string name="spoofing_title">Usurpation</string>
-    <string name="spoofing_summary">Play Integrity, identité de l\'appareil et usurpation de fonctionnalités</string>
-    <string name="spoofing_integrity_category">Play Integrity</string>
-    <string name="spoofing_identity_category">Identité de l\'appareil</string>
-    <string name="spoofing_features_category">Fonctionnalités matérielles</string>
-    <string name="spoofing_pixel_props_title">Propriétés Pixel</string>
-    <string name="spoofing_pixel_props_summary">Faire passer les applications sélectionnées pour un appareil Pixel afin de débloquer les fonctionnalités exclusives Pixel</string>
-    <string name="spoofing_app_specific_category">Substitutions par application</string>
-    <string name="spoofing_photos_title">Google Photos</string>
-    <string name="spoofing_photos_summary">Faire passer Google Photos pour un Pixel XL</string>
-    <string name="spoofing_snap_title">Snapchat</string>
-    <string name="spoofing_snap_summary">Faire passer Snapchat pour un Pixel XL afin de corriger d\'éventuels problèmes de messagerie</string>
-    <string name="spoofing_applying_changes">Application des modifications d\'usurpation\u2026</string>
     <string name="spoofing_reset_defaults_title">Rétablir les valeurs par défaut</string>
     <string name="spoofing_reset_defaults_summary">Restaurer les valeurs par défaut de Play Integrity, de la liste cible, du niveau de correctif et de GameProps. Votre Keybox est conservée</string>
     <string name="spoofing_reset_defaults_dialog_title">Réinitialiser les paramètres d\'usurpation ?</string>
     <string name="spoofing_reset_defaults_dialog_message">Cela efface la configuration Play Integrity, la substitution de correctif de sécurité et la configuration GameProps, et restaure la liste cible TrickyStore par défaut. Votre Keybox est conservée. Play Integrity et le niveau de correctif sont récupérés de nouveau peu après. Les interrupteurs d\'activation ne sont pas modifiés.</string>
-    <string name="spoofing_reset_defaults_confirm">Réinitialiser</string>
     <string name="spoofing_reset_defaults_done">Paramètres d\'usurpation réinitialisés</string>
-    <string name="tensor_spoof_title">Cibles des fonctionnalités Tensor</string>
-    <string name="tensor_spoof_summary">Accorder aux applications sélectionnées l\'accès aux fonctionnalités IA exclusives à Pixel Tensor</string>
-    <string name="tensor_spoof_enable">Usurpation Tensor</string>
-    <string name="tensor_spoof_enable_summary">Accorder aux applications sélectionnées l\'accès aux fonctionnalités exclusives à Pixel Tensor</string>
-    <string name="tensor_targets_none_configured">Aucune application ciblée</string>
-    <string name="tensor_targets_count">%1$d applications ciblées</string>
-    <string name="tensor_targets_empty_description">Les applications sélectionnées signaleront les fonctionnalités matérielles Tensor pour débloquer l\'IA et les fonctions exclusives Pixel</string>
-    <string name="user_selectable_app_spoofing_title">Usurpation d\'applications et de jeux</string>
-    <string name="user_selectable_app_spoofing_summary">Usurper les propriétés de l\'appareil pour des applications et jeux spécifiques</string>
-    <string name="user_select_spoofing_profile_title">Sélectionner un profil d\'usurpation</string>
-    <string name="app_spoofing_category_title">Usurpation par application</string>
-    <string name="app_spoofing_header_title">Activer l\'usurpation</string>
-    <string name="app_spoofing_configured_count">%1$d applications et jeux usurpés</string>
-    <string name="app_spoofing_disabled">Désactivé</string>
-    <string name="app_spoofing_add_apps">Ajouter des applications et jeux</string>
-    <string name="app_spoofing_clear_all">Tout effacer</string>
-    <string name="app_spoofing_configured_apps">Applications et jeux configurés</string>
-    <string name="app_spoofing_no_apps_configured">Aucune application ni jeu configuré</string>
-    <string name="app_spoofing_spoof_model">Modèle usurpé</string>
-    <string name="app_spoofing_select_spoof_model">Sélectionner le modèle usurpé</string>
-    <string name="app_spoofing_change_app">Changer d\'application</string>
-    <string name="app_spoofing_empty_description">Les applications sélectionnées signaleront une identité d\'appareil usurpée pour contourner les vérifications matérielles</string>
-    <string name="app_spoofing_clear_all_confirm">Cela supprimera toutes les entrées d\'usurpation d\'applications configurées.</string>
-    <string name="app_spoofing_no_apps_available">Aucune application ni jeu disponible</string>
-    <string name="app_spoofing_no_apps_found">Aucun résultat pour « %s »</string>
-    <string name="app_spoofing_longpress_hint">Appui long pour réattribuer rapidement un profil</string>
-    <string name="app_spoofing_remove_title">Supprimer l\'application ?</string>
-    <string name="app_spoofing_remove_confirm">Supprimer %1$s de la liste d\'usurpation ?</string>
-    <string name="add_new_spoof_profile">Ajouter un nouveau profil</string>
-    <string name="add_custom_spoof_profile_title">Ajouter un profil d\'usurpation personnalisé</string>
-    <string name="custom_spoof_profile_name">Nom du profil</string>
-    <string name="custom_spoof_profile_brand">Marque</string>
-    <string name="custom_spoof_profile_manufacturer">Fabricant</string>
-    <string name="custom_spoof_profile_device">Appareil</string>
-    <string name="custom_spoof_profile_model">Modèle</string>
-    <string name="custom_spoof_profile_fingerprint">Empreinte (facultatif)</string>
-    <string name="custom_spoof_profile_product">Produit (facultatif)</string>
-    <string name="pp_target_count">Usurpation de %1$d application(s) en tant que Pixel</string>
-    <string name="pp_spoof_as">Usurper en tant que</string>
-    <string name="pp_empty_description">Les applications sélectionnées signaleront l\'identité de l\'appareil Pixel choisi pour débloquer les fonctionnalités exclusives Pixel</string>
-    <string name="pp_mainline_unsupported">Cet appareil est déjà un Pixel. L\'usurpation n\'est pas disponible sur les appareils Pixel officiels.</string>
-
     <!-- Miscellaneous/Play Integrity & TrickyStore -->
-    <string name="play_integrity_fix_title">Play Integrity Fix</string>
-    <string name="play_integrity_fix_summary">Gérer la configuration PIF et les empreintes d\'appareil pour l\'intégrité de base</string>
-    <string name="pif_status">État</string>
-    <string name="pif_active_config">Configuration active</string>
-    <string name="pif_no_config">Aucune configuration chargée</string>
-    <string name="pif_config_loaded">Configuration chargée</string>
-    <string name="pif_fetch_pixel_beta">Récupérer l\'empreinte Pixel Beta</string>
-    <string name="pif_fetch_pixel_beta_summary">Télécharger la dernière empreinte Pixel Beta depuis Google</string>
-    <string name="pif_fetching">Récupération depuis Google\u2026</string>
-    <string name="pif_fetched_model">Empreinte récupérée pour %s</string>
-    <string name="pif_import_config">Importer une configuration</string>
-    <string name="pif_import_config_summary">Importer une configuration PIF depuis un fichier</string>
-    <string name="pif_imported_as">Importée en tant que %s</string>
-    <string name="pif_delete_config">Supprimer la configuration active</string>
-    <string name="pif_delete_config_summary">Supprimer le fichier de configuration actuellement actif</string>
-    <string name="pif_delete_title">Supprimer %s ?</string>
-    <string name="pif_delete_message">Ce fichier de configuration sera définitivement supprimé.</string>
     <string name="pif_wipe_playstore_title">Effacer les données du Play Store ?</string>
     <string name="pif_wipe_playstore_message">L\'application de cette empreinte fonctionne mieux avec une session Play Store neuve. Effacer les données du Play Store maintenant ? Cela vous déconnectera et videra son cache local ainsi que la file de téléchargement.</string>
     <string name="pif_wipe_confirm">Effacer les données</string>
-    <string name="pif_deleted">%s supprimé</string>
-    <string name="pif_config_details">Détails de la configuration</string>
-    <string name="pif_failed">Échec : %s</string>
-    <string name="pif_select_device">Sélectionner un appareil</string>
     <string name="pif_recommended_suffix">Recommandé</string>
     <string name="pif_device_suggested">%1$s (Suggéré)</string>
-    <string name="pif_generating">Génération de la configuration\u2026</string>
-    <string name="pif_footer_title">Obtenir l\'intégrité de base</string>
     <string name="pif_footer_body">Une empreinte Canary est vérifiée au maximum une fois par jour et remplacée automatiquement environ deux semaines avant son expiration. Les configurations Canary expirent environ 6 semaines après leur date de sortie — la date d\'expiration est indiquée dans le résumé de la configuration active.\n\nPour une configuration manuelle :\n1. Appuyez sur « Récupérer l\'empreinte Pixel Canary » et sélectionnez un appareil.\n2. Si aucun appareil n\'est trouvé, importez une configuration PIF fonctionnelle depuis une source fiable. Les fichiers de configuration ne sont pas fournis.\n3. Vérifiez de nouveau votre statut Play Integrity.\n\nSupprimez toujours la configuration active avant d\'en importer une nouvelle. Charger une configuration PIF expirée fera échouer l\'intégrité forte de TrickyStore même avec une Keybox valide.\n\nUsurpation avancée :\n• Usurpation d\'empreinte Play Store — laissez désactivé sauf avis contraire. Usurper FINGERPRINT pour le Play Store est rarement nécessaire et peut causer des problèmes.\n• Usurper le SDK pour le Play Store — présente le SDK 32 au Play Store pour forcer l\'ancien chemin de verdict &lt;A13. Cela peut perturber le fonctionnement du Play Store, laissez-le désactivé sauf pour tester.\n• Usurper les champs de build et les propriétés système — laissez activé. Ils présentent l\'empreinte à DroidGuard.\n• Usurper le fournisseur Keystore — gardez désactivé lorsqu\'une Keybox est utilisée, car cela contourne l\'attestation Keybox.\n• Usurper la signature ROM — expérimental.</string>
-    <string name="pif_invalid_fingerprint">Format d\'empreinte invalide</string>
-    <string name="pif_no_devices_found">Aucun appareil trouvé</string>
-    <string name="pif_master_switch_title">Activer Play Integrity Fix</string>
     <string name="pif_advanced_settings">Usurpation avancée</string>
     <string name="pif_spoof_vending_finger_title">Usurpation d\'empreinte Play Store</string>
     <string name="pif_spoof_vending_finger_summary">Contrôle quelle valeur FINGERPRINT est présentée au processus du Play Store</string>
@@ -888,99 +153,29 @@
     <string name="pif_reset_advanced_message">Réinitialiser toutes les options d\'usurpation avancée par défaut ? L\'empreinte actuelle est conservée.</string>
     <string name="pif_vending_finger_disabled">Désactivé (par défaut)</string>
     <string name="pif_vending_finger_same">Identique à l\'empreinte DroidGuard</string>
-    <string name="tricky_store_title">TrickyStore</string>
-    <string name="tricky_store_summary">Gérer la Keybox et les applications cibles pour l\'attestation d\'intégrité forte</string>
-    <string name="ts_master_switch_title">Activer l\'usurpation TrickyStore</string>
-    <string name="ts_keybox_management">Gestion de la Keybox</string>
-    <string name="ts_import_keybox">Importer une Keybox</string>
-    <string name="ts_no_keybox">Aucune Keybox installée</string>
-    <string name="ts_keybox_installed">Keybox installée</string>
-    <string name="ts_keybox_imported">Keybox importée avec succès</string>
     <string name="ts_wipe_playstore_message">Le Play Store met en cache les verdicts d\'intégrité. Effacer ses données maintenant pour que la nouvelle Keybox prenne effet immédiatement ? Cela vous déconnectera et videra son cache local ainsi que la file de téléchargement.</string>
-    <string name="ts_delete_keybox">Supprimer la Keybox</string>
-    <string name="ts_delete_keybox_summary">Supprimer le fichier Keybox</string>
-    <string name="ts_delete_keybox_title">Supprimer la Keybox ?</string>
-    <string name="ts_delete_keybox_message">Le fichier Keybox sera définitivement supprimé.</string>
-    <string name="ts_keybox_deleted">Keybox supprimée</string>
-    <string name="ts_target_configuration">Configuration des cibles</string>
-    <string name="ts_manage_target_apps">Gérer les applications cibles</string>
-    <string name="ts_no_targets">Aucune application cible configurée</string>
-    <string name="ts_target_apps_count">%d applications configurées</string>
-    <string name="ts_import_target_list">Importer la liste cible</string>
-    <string name="ts_import_target_list_summary">Importer target.txt depuis un fichier</string>
-    <string name="ts_invalid_patch_date">Format de date invalide. Utilisez AAAA-MM-JJ</string>
-    <string name="ts_target_list_imported">Liste cible importée</string>
     <string name="ts_target_list_invalid">Liste cible rejetée près de : %s</string>
-    <string name="ts_targets_saved">Liste cible enregistrée</string>
-    <string name="ts_failed">Échec : %s</string>
-    <string name="ts_footer_title">Obtenir l\'intégrité forte</string>
-    <string name="ts_footer_body">1. Obtenez un fichier XML Keybox valide auprès d\'une source fiable. Les Keybox ne sont pas fournies ; vous devez en trouver une vous-même.\n2. Appuyez sur \"Importer une Keybox\" et chargez le fichier.\n3. Ouvrez \"Gérer les applications cibles\" et sélectionnez Services Google Play et Google Play Store.\n4. Définissez le mode cible sur \"Leaf\" si votre appareil dispose d\'un TEE fonctionnel ; sinon, laissez-le sur Auto.\n5. Vérifiez de nouveau votre statut Play Integrity.\n\nSupprimez toujours la Keybox existante avant d\'en importer une nouvelle. Si Google révoque une Keybox, elle peut encore permettre d\'atteindre l\'intégrité de l\'appareil même si l\'intégrité forte échoue.</string>
     <string name="ts_patch_stale_warning">%1$s (obsolète, 12 mois ou plus)</string>
-    <string name="ts_security_patch">Date du correctif de sécurité</string>
-    <string name="ts_no_patch">Non définie (utilise celle de l\'appareil)</string>
-    <string name="ts_select_target_apps">Sélectionner les applications cibles</string>
-    <string name="ts_select_target_apps_desc">Choisir les applications pour activer l\'usurpation d\'attestation</string>
-    <string name="ts_selected_count">%d sélectionnée(s)</string>
-    <string name="ts_mode_auto">Auto</string>
-    <string name="ts_mode_leaf">Leaf</string>
-    <string name="ts_mode_cert">Cert</string>
     <string name="ts_mode_skip">Ignorer</string>
-    <string name="ts_verification_mode">Mode de vérification</string>
-    <string name="ts_verification_mode_auto">Auto</string>
-    <string name="ts_verification_mode_cert">Cert</string>
-    <string name="ts_verification_mode_leaf">Leaf</string>
-    <string name="ts_verification_auto_count">%1$d auto</string>
-    <string name="ts_verification_cert_count">%1$d cert</string>
-    <string name="ts_verification_leaf_count">%1$d leaf</string>
     <string name="ts_verification_skip_count">%1$d ignorée(s)</string>
-    <string name="ts_revocation_status">État de révocation</string>
-    <string name="ts_revocation_checking">Vérification de l\'état de révocation…</string>
-    <string name="ts_revocation_no_keybox">Aucune Keybox installée</string>
-    <string name="ts_revocation_valid">✓ Valide — non révoquée</string>
-    <string name="ts_revocation_revoked">✗ Révoquée (%s)</string>
-    <string name="ts_revocation_suspended">⚠ Suspendue (%s)</string>
-    <string name="ts_revocation_soft_banned">Bannie temporairement (l\'intégrité forte échouera)</string>
-    <string name="ts_revocation_network_error">Impossible de joindre le serveur de révocation</string>
-    <string name="ts_revocation_error">Échec de la vérification : %s</string>
-    <string name="ts_revocation_last_checked">Dernière vérification : %1$s</string>
-    <string name="ts_revocation_tap_to_check">Appuyer pour vérifier l\'état de révocation</string>
-    <string name="ts_revocation_not_yet_checked">État pas encore vérifié — appuyer pour vérifier</string>
-    <string name="ts_fetch_keybox">Récupérer la Keybox officielle</string>
-    <string name="ts_fetch_keybox_summary">Télécharger la Keybox</string>
-    <string name="ts_fetch_keybox_fetching">Récupération de la Keybox…</string>
-    <string name="ts_fetch_keybox_success">Keybox officielle récupérée avec succès</string>
-    <string name="ts_fetch_keybox_failed">Échec de la récupération : %s</string>
-    <string name="ts_fetch_keybox_revoked_refetch">Keybox révoquée, récupération d\'une version plus récente…</string>
-    <string name="ts_fetch_keybox_same_file">La Keybox est déjà à jour</string>
-    <string name="ts_fetch_keybox_blocked">Votre Keybox est valide — aucune récupération nécessaire</string>
-    <string name="ts_fetch_keybox_last_fetched">Dernière récupération : %1$s</string>
-    <string name="ts_fetch_keybox_auto_replaced">Keybox remplacée automatiquement par une version valide</string>
-    <string name="ts_fetch_keybox_soft_banned_refetch">Keybox bannie temporairement, conservation actuelle et tentative de récupération d\'une meilleure…</string>
-    <string name="ts_fetch_keybox_no_valid_found">Aucune Keybox valide disponible pour le moment, nouvelle tentative demain</string>
-
     <!-- TrickyStore: revocation status -->
     <string name="ts_revocation_expiring_soon">Le certificat de la Keybox expire bientôt</string>
     <string name="ts_revocation_chain_invalid">La chaîne de certificats de la Keybox est invalide</string>
     <string name="ts_revocation_untrusted_root">La racine du certificat de la Keybox n\'est pas approuvée</string>
-
     <!-- TrickyStore: automatic keybox replacement -->
     <string name="ts_fetch_keybox_suspended_refetch">La Keybox est suspendue. Récupération d\'une remplaçante…</string>
-
     <!-- TrickyStore: untrusted root dialog -->
     <string name="ts_untrusted_root_title">Racine Keybox non approuvée</string>
     <string name="ts_untrusted_root_message">La Keybox importée n\'est pas signée par une racine d\'attestation Google approuvée. Elle risque de ne pas fonctionner correctement. Voulez-vous la conserver ou la remplacer ?</string>
     <string name="ts_untrusted_root_keep">Conserver</string>
     <string name="ts_untrusted_root_replace">Remplacer</string>
-
     <!-- TrickyStore: invalid chain dialog -->
     <string name="ts_chain_invalid_title">Chaîne de certificats Keybox invalide</string>
     <string name="ts_chain_invalid_message">La Keybox importée possède une chaîne de certificats invalide et risque de ne pas fonctionner correctement. Voulez-vous la conserver ou la remplacer ?</string>
-
     <!-- TrickyStore: expiring certificate dialog -->
     <string name="ts_expiry_unknown">date inconnue</string>
     <string name="ts_expiring_soon_title">Keybox bientôt expirée</string>
     <string name="ts_expiring_soon_message">Le certificat actuel de la Keybox expire le %1$s. Voulez-vous le conserver ou le remplacer ?</string>
-
     <!-- Device RKP (Duck) keybox generation in TrickyStore -->
     <string name="ts_rkp_title">RKP de l\'appareil · Duck</string>
     <string name="ts_rkp_enabled">Utiliser le RKP de l\'appareil</string>
@@ -1017,69 +212,24 @@
     <string name="ts_rkp_native_unavailable">L\'utilitaire d\'approvisionnement natif est indisponible ou incompatible avec ce firmware</string>
     <string name="ts_rkp_native_transport">Le service d\'approvisionnement natif s\'est arrêté de façon inattendue. L\'approvisionnement automatique est en pause.</string>
     <string name="ts_rkp_invalid_response">L\'appareil a renvoyé une réponse d\'approvisionnement invalide. La Keybox existante a été conservée.</string>
-
     <!-- TrickyStore app list -->
     <string name="action_add_installed">Ajouter les applications installées</string>
-
     <plurals name="ts_added_installed_count">
         <item quantity="one">%d application installée ajoutée</item>
         <item quantity="other">%d applications installées ajoutées</item>
     </plurals>
     <string name="ts_target_apps_empty_description">Aucune application ne correspond à votre recherche ou configuration</string>
-
     <!-- Generic actions & labels -->
-    <string name="action_enable">Activer</string>
-    <string name="action_disable">Désactiver</string>
-    <string name="action_apply">Appliquer</string>
-    <string name="applied">Appliqué</string>
-    <string name="action_delete">Supprimer</string>
-    <string name="action_clear">Effacer</string>
-    <string name="action_yes">Oui</string>
-    <string name="action_set">Définir</string>
-    <string name="action_reset">Réinitialiser</string>
-    <string name="action_remove">Retirer</string>
-    <string name="action_add">Ajouter</string>
-    <string name="action_add_apps">Ajouter des applications</string>
-    <string name="action_choose_app">Choisir une application</string>
-    <string name="action_search_apps">Rechercher des applications</string>
-    <string name="action_select_all">Tout sélectionner</string>
     <string name="action_deselect_unnecessary">Désélectionner les inutiles</string>
-    <string name="action_restart">Redémarrer</string>
-    <string name="action_reboot_now">Redémarrer maintenant</string>
-    <string name="show_system_apps">Afficher les applications système</string>
-    <string name="hide_system_apps">Masquer les applications système</string>
-    <string name="default_value">Par défaut</string>
-    <string name="never">Jamais</string>
-    <string name="delete_message">Supprimer l\'élément sélectionné ?</string>
-    <string name="active_content_desc">Actif</string>
-    <string name="reboot_device">Redémarrer l\'appareil</string>
-    <string name="reboot_required_title">Redémarrage requis</string>
-    <string name="reboot_required_message">Un redémarrage est nécessaire pour appliquer les changements de police. Redémarrer maintenant ?</string>
-    <string name="action_later">Plus tard</string>
-    <string name="common_clear_search">Effacer la recherche</string>
-    <string name="common_system_badge">SYS</string>
-
     <!-- Notification row transparency -->
-    <string name="notifications">Notifications</string>
-    <string name="notification_row_transparency_title">Notifications translucides</string>
-    <string name="notification_row_transparency_summary">Définir un arrière-plan translucide pour les notifications dans les paramètres rapides</string>
-    <string name="notification_row_transparency_lockscreen_title">Notifications translucides sur l\'écran de verrouillage</string>
-    <string name="notification_row_transparency_lockscreen_summary">Définir un arrière-plan translucide pour les notifications sur l\'écran de verrouillage</string>
-
     <!-- Status bar - Battery estimate -->
     <string name="status_bar_battery_estimate_title">Autonomie restante</string>
     <string name="status_bar_battery_estimate_summary">Afficher la durée restante estimée de la batterie dans les paramètres rapides</string>
-
     <!-- Rainbow Unicorn dashboard -->
     <string name="rainbow_hero_subtitle">Faites vôtre Android</string>
     <string name="rainbow_misc_summary">Comportement du système, gestes et options du quotidien</string>
     <string name="rainbow_spoofing_summary">Identité de l\'appareil et contrôles de compatibilité</string>
-
-    <string name="rainbow_title">Rainbow Unicorn</string>
-
     <!-- Dynamic Bar -->
-    <string name="dynamic_bar_category_title">Dynamic Bar</string>
-    <string name="dynamic_bar">Dynamic Bar</string>
     <string name="dynamic_bar_summary">Pastille intelligente dans la barre d\'état pour les événements actifs comme l\'enregistrement, les médias, les minuteurs et plus</string>
     <string name="dynamic_bar_enable">Activer Dynamic Bar</string>
     <string name="dynamic_bar_enable_summary">Afficher une pastille dynamique dans la barre d\'état pour les événements en direct</string>
@@ -1095,7 +245,6 @@
     <string name="dynamic_bar_lockscreen_media_lyrics_summary">Afficher les paroles sous la pastille musicale de l\'écran de verrouillage si disponibles</string>
     <string name="dynamic_bar_chip_style_title">Style de la pastille dans la barre d\'état</string>
     <string name="dynamic_bar_chip_style_pill">Pilule</string>
-    <string name="dynamic_bar_chip_style_circle">Cercle</string>
     <string name="dynamic_bar_compact_notifications">Notifications compactes</string>
     <string name="dynamic_bar_compact_notifications_summary">Afficher d\'abord les notifications sous forme de petite pastille, appuyer pour développer</string>
     <string name="dynamic_bar_events">Événements</string>
@@ -1105,7 +254,6 @@
     <string name="dynamic_bar_event_media_summary">Musique en cours et commandes audio</string>
     <string name="dynamic_bar_event_call">Appel en cours</string>
     <string name="dynamic_bar_event_call_summary">Appels entrants et en cours</string>
-    <string name="dynamic_bar_event_notification">Notifications</string>
     <string name="dynamic_bar_event_notification_summary">Alertes de notifications entrantes</string>
     <string name="dynamic_bar_event_timer">Minuteur</string>
     <string name="dynamic_bar_event_timer_summary">Compte à rebours de l\'application Horloge</string>
@@ -1115,21 +263,16 @@
     <string name="dynamic_bar_event_alarm_summary">Alarmes en cours et à venir</string>
     <string name="dynamic_bar_event_charging">Charge démarrée</string>
     <string name="dynamic_bar_event_charging_summary">Niveau de batterie lors du branchement</string>
-    <string name="dynamic_bar_event_bluetooth">Bluetooth</string>
     <string name="dynamic_bar_event_bluetooth_summary">État de connexion de l\'appareil</string>
-    <string name="dynamic_bar_event_hotspot">Point d\'accès</string>
     <string name="dynamic_bar_event_hotspot_summary">Indicateur de point d\'accès mobile actif</string>
     <string name="dynamic_bar_event_ringer">Mode de sonnerie</string>
     <string name="dynamic_bar_event_ringer_summary">Changements de mode silencieux, vibreur et sonnerie</string>
-    <string name="dynamic_bar_event_vpn">VPN</string>
     <string name="dynamic_bar_event_vpn_summary">Indicateur de connexion VPN active</string>
     <string name="dynamic_bar_event_clipboard">Presse-papiers</string>
     <string name="dynamic_bar_event_clipboard_summary">Aperçu du texte et des images copiés</string>
-    <string name="dynamic_bar_event_torch">Lampe torche</string>
     <string name="dynamic_bar_event_torch_summary">Activation et luminosité de la lampe torche</string>
     <string name="dynamic_bar_event_ongoing">Activités en cours</string>
     <string name="dynamic_bar_event_ongoing_summary">Navigation, livraisons et autres activités en direct</string>
-    <string name="dynamic_bar_event_sports">Sports</string>
     <string name="dynamic_bar_event_sports_summary">Scores en direct et actualités des matchs</string>
     <string name="dynamic_bar_event_app_switch">Changement d\'application récente</string>
     <string name="dynamic_bar_event_app_switch_summary">Afficher la pastille lors du basculement entre applications récentes</string>
@@ -1148,9 +291,7 @@
     <string name="dynamic_bar_guide_keyguard_title">Pastille sur l\'écran de verrouillage</string>
     <string name="dynamic_bar_footer_title">À propos de Dynamic Bar</string>
     <string name="dynamic_bar_footer_body">Dynamic Bar transforme votre barre d\'état en un centre interactif. Les pastilles d\'état apparaissent et s\'animent selon les événements système, vous offrant des informations immédiates sans interrompre votre travail.\n\nChaque type d\'événement dispose de sa propre couleur d\'accentuation et d\'une carte étendue avec des actions rapides.</string>
-
     <!-- Dynamic Island -->
-    <string name="status_bar_dynamic_island_title">Dynamic Island</string>
     <string name="status_bar_dynamic_island_summary">Afficher les activités en direct, commandes et mises à jour autour du poinçon caméra</string>
     <string name="dynamic_island_width_title">Largeur de Dynamic Island</string>
     <string name="dynamic_island_width_summary">Modifier la longueur horizontale de la pastille Dynamic Island</string>
@@ -1165,7 +306,6 @@
     <string name="dynamic_island_alarms_summary">Afficher la prochaine alarme dans l\'îlot</string>
     <string name="dynamic_island_stopwatch_title">Chronomètre</string>
     <string name="dynamic_island_stopwatch_summary">Garder un chronomètre actif visible dans l\'îlot</string>
-    <string name="dynamic_island_flashlight_title">Lampe torche</string>
     <string name="dynamic_island_flashlight_summary">Contrôler votre lampe torche depuis l\'îlot</string>
     <string name="dynamic_island_live_scores_title">Scores en direct</string>
     <string name="dynamic_island_live_scores_summary">Suivre les scores sportifs en direct et les mises à jour des applications compatibles</string>
@@ -1175,19 +315,14 @@
     <string name="dynamic_island_ongoing_activities_summary">Afficher les tâches en arrière-plan comme les téléchargements, sauvegardes ou extractions dans l\'îlot</string>
     <string name="dynamic_island_calls_title">Appels en cours</string>
     <string name="dynamic_island_calls_summary">Afficher l\'état de l\'appel en cours avec la durée et des commandes rapides</string>
-
     <!-- IME button space -->
     <string name="show_ime_space_title">Afficher l\'espace du bouton de clavier</string>
     <string name="show_ime_space_summary">Activer la fonction de changement rapide de mode de saisie ou masquer le clavier virtuel depuis la barre en bas de l\'écran lors de la saisie</string>
-
     <!-- Charging Animation -->
     <string name="charging_animation_enable_title">Activer l\'animation de charge</string>
     <string name="charging_animation_style_title">Style d\'animation</string>
     <string name="charging_animation_style_ripple">Onde circulaire AOSP</string>
-    <string name="charging_animation_style_xperience">XPerience</string>
     <string name="charging_animation_style_warp_pulse">Énergie flash</string>
-    <string name="charging_animation_style_xiaomi">Xiaomi HyperOS (Turbo Charge)</string>
-    <string name="charging_animation_style_oneplus">OnePlus / Oppo SUPERVOOC</string>
     <string name="charging_animation_style_bubble">Flux de bulles</string>
     <string name="charging_animation_style_neon">Néon cyber</string>
     <string name="charging_animation_style_beam">Rayon d\'énergie</string>
@@ -1196,19 +331,14 @@
     <string name="charging_animation_style_nebula">Nébuleuse cosmique</string>
     <string name="charging_animation_style_matrix">Matrice numérique</string>
     <string name="charging_animation_style_geoflow">Formes Geoflow</string>
-    <string name="charging_animation_color_mode_title">Mode de couleur</string>
-    <string name="charging_animation_color_mode_default">Par défaut</string>
-    <string name="charging_animation_color_mode_accent">Accentuation système</string>
     <string name="charging_animation_color_mode_rainbow">Arc-en-ciel dynamique</string>
     <string name="charging_animation_ripple_opacity_title">Opacité de l\'effet</string>
     <string name="charging_animation_ripple_opacity_summary">Définir la transparence des éléments de l\'effet</string>
-    <string name="charging_animation_glow_intensity_title">Intensité de la lueur</string>
+    <string name="charging_animation_glow_intensity_title">Intensité du halo</string>
     <string name="charging_animation_glow_intensity_summary">Luminosité de l\'aura et de la lueur d\'énergie</string>
-    <string name="charging_animation_show_on_lockscreen_title">Afficher sur l\'écran de verrouillage</string>
     <string name="charging_animation_show_on_lockscreen_summary">Jouer l\'animation lors du branchement sur l\'écran de verrouillage</string>
     <string name="charging_animation_show_on_aod_title">Afficher sur l\'affichage ambiant (AOD)</string>
     <string name="charging_animation_show_on_aod_summary">Jouer l\'animation lors du branchement lorsque l\'écran est en mode ambiant / toujours actif</string>
-
     <!-- One UI 9 Design & Physics -->
     <string name="oneui_design_title">Design et physique One UI 9</string>
     <string name="oneui_design_dashboard_summary">Fenêtres élastiques, boîtes de dialogue, curseurs, interrupteurs et retour de rebond</string>
@@ -1222,7 +352,6 @@
     <string name="oneui_design_seekbar_summary">Pistes One UI extensibles, curseurs évolutifs, barres de progression et curseurs de volume en pilule</string>
     <string name="oneui_design_switches_title">Interrupteurs One UI 9</string>
     <string name="oneui_design_switches_summary">Interrupteurs en forme de pilule avec animation fluide par courbe de Bézier</string>
-
     <!-- Liquid Glass Lockscreen Clock -->
     <string name="liquid_glass_clock_category_title">Horloge Liquid Glass</string>
     <string name="liquid_glass_clock_height_title">Hauteur d\'étirement des chiffres</string>
@@ -1236,7 +365,6 @@
     <string name="liquid_glass_shortcuts_title">Boutons de raccourci Liquid Glass</string>
     <string name="liquid_glass_shortcuts_summary">Styliser les raccourcis inférieurs de l\'écran de verrouillage avec des anneaux givrés translucides</string>
     <string name="liquid_glass_clock_required_summary">Disponible lorsque l\'horloge Liquid Glass de l\'écran de verrouillage est active</string>
-
     <!-- Depth Wallpaper (Global) -->
     <string name="dw_wallpaper_enabled_global_summary">Superposer le détourage du sujet devant n\'importe quelle horloge de l\'écran de verrouillage</string>
     <string name="dw_mode_title">Source du sujet</string>

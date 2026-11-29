@@ -64,9 +64,13 @@ public class Lockscreen extends SettingsPreferenceFragment implements
     private static final String UDFPS_RESOURCES_PACKAGE = "mx.xperience.udfps.animations";
     private static final String KEY_LIQUID_GLASS_CATEGORY = "liquid_glass_clock_category";
     private static final String LIQUID_GLASS_CLOCK_ID = "LiquidGlassClock";
+    private static final String KEY_WEATHER_CATEGORY = "weather_category";
+    private static final String KEY_WEATHER_SETTINGS = "omnijaws_weather_settings";
+    private static final String OMNIJAWS_PACKAGE = "org.omnirom.omnijaws";
 
     private PreferenceCategory mLockScreenCategory;
     private PreferenceCategory mLiquidGlassCategory;
+    private PreferenceCategory mWeatherCategory;
     private ContentObserver mClockObserver;
 
     private PreferenceCategory mAnimationsCategory;
@@ -85,6 +89,11 @@ public class Lockscreen extends SettingsPreferenceFragment implements
 
         mLockScreenCategory = (PreferenceCategory) findPreference(LOCKSCREEN_INTERFACE_CATEGORY);
         mLiquidGlassCategory = (PreferenceCategory) findPreference(KEY_LIQUID_GLASS_CATEGORY);
+        mWeatherCategory = (PreferenceCategory) findPreference(KEY_WEATHER_CATEGORY);
+        if (mWeatherCategory != null
+                && !XperienceUtils.isPackageInstalled(ctx, OMNIJAWS_PACKAGE)) {
+            preferenceScreen.removePreference(mWeatherCategory);
+        }
 
         mAnimationsCategory = (PreferenceCategory) findPreference(KEY_ANIMATIONS_CATEGORY);
         mUdfpsAnimation = (Preference) findPreference(KEY_UDFPS_ANIMATION);
@@ -238,6 +247,9 @@ public class Lockscreen extends SettingsPreferenceFragment implements
                 if (!hasFingerprint || !hasUdfpsResources) {
                     keys.add(KEY_UDFPS_ANIMATION);
                     keys.add(KEY_UDFPS_ICON);
+                }
+                if (!XperienceUtils.isPackageInstalled(context, OMNIJAWS_PACKAGE)) {
+                    keys.add(KEY_WEATHER_SETTINGS);
                 }
                 return keys;
             }

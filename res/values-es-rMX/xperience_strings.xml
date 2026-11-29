@@ -133,8 +133,8 @@
     <!-- PIF -->
     <string name="pif_title">Play Integrity</string>
     <string name="pif_summary">Gestionar los datos de Play Integrity del dispositivo para Google Play Services</string>
-    <string name="pif_data_title">Seleccionar PIF JSON para suplantar</string>
-    <string name="pif_data_summary">Seleccione el JSON PIF utilizado para la suplantación de identidad de prop para los servicios móviles de Google y Play Store. Haga clic en el botón Eliminar para restablecer los datos PIF props y utilizar los props PIF dinámicos, que se utilizan de forma predeterminada.</string>
+    <string name="pif_data_title">Cargar datos PIF</string>
+    <string name="pif_data_summary">Seleccione un archivo PIF JSON a cargar</string>
     <string name="pif_data_delete_title">Borrar datos PIF</string>
     <string name="pif_data_delete_summary">Eliminar datos PIF cargados actualmente</string>
     <string name="pif_data_loaded">Datos PIF cargados correctamente</string>

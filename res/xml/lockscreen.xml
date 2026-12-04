@@ -18,7 +18,7 @@ limitations under the License.
     android:title="@string/misc_title"
     xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
 
-    <!--<PreferenceCategory
+    <PreferenceCategory
         android:key="powermenu"
         android:title="@string/lockscreen_enable_power_menu_cat">
 
@@ -28,7 +28,7 @@ limitations under the License.
         android:summary="@string/lockscreen_enable_power_menu_summary"
         android:defaultValue="true" />
 
-    </PreferenceCategory>-->
+    </PreferenceCategory>
 
    <PreferenceCategory
         android:key="ambient_display_category"
